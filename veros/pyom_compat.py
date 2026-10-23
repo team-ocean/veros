@@ -97,12 +97,10 @@ def pyom_from_state(state, pyom_obj, ignore_attrs=None, init_streamfunction=None
     ]
     if unsupported:
         raise ValueError(f"PyOM 2.3.1 cannot represent enabled settings: {', '.join(unsupported)}")
-    if state.settings.get("enable_partial_cells"):
-        raise ValueError("PyOM does not support partial cells")
 
     unsupported = [
         name
-        for name in ("enable_neutral_nonstable_zero_slope", "enable_tke_positive_diffusion")
+        for name in ("enable_partial_cells", "enable_neutral_nonstable_zero_slope", "enable_tke_positive_diffusion")
         if state.settings.get(name)
     ]
     if unsupported:
