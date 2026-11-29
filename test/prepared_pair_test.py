@@ -76,3 +76,33 @@ def test_prospective_advance_preserves_independent_work(prepared_pair):
         assert np.all(schedule >= 0)
         np.testing.assert_array_equal(column.energy, step["output"]["end"])
         np.testing.assert_array_equal(column.preceding_shear, step["inputs"]["outgoing_shear"])
+
+
+def test_prospective_tangent_matches_independent_work_response(prepared_pair):
+    from benchmarks.ad_demos.prepared_pair import ColumnDirection, solve_prospective, solve_prospective_tangent
+
+    columns, faces, data = prepared_pair
+    step = solve_prospective(columns, faces, data["settings"], *data["clocks"])
+    direction = tuple(
+        ColumnDirection(
+            high=np.zeros_like(column.high),
+            low=np.zeros_like(column.low),
+            energy=column.energy if i == 0 else np.zeros_like(column.energy),
+            stratification=np.zeros_like(column.stratification),
+            preceding_shear=np.zeros_like(column.preceding_shear),
+        )
+        for i, column in enumerate(columns)
+    )
+    response = solve_prospective_tangent(
+        columns,
+        faces,
+        data["settings"],
+        *data["clocks"],
+        step,
+        column=direction,
+        velocity=tuple(np.zeros_like(face.velocity) for face in faces),
+    )
+    # Independently reconstructed first-interval mixing work slopes in joules
+    # per unit change in log initial western-column turbulent energy.
+    expected = [96593374381.00005, 91520024.68173193]
+    np.testing.assert_allclose([column["work"] for column in response["corrected"]], expected, rtol=0, atol=0.01)
