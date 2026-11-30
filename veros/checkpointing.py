@@ -612,7 +612,8 @@ class CheckpointedIntegrator:
                         raise ValueError("Terminal cotangent shapes or dtypes differ from the carry cotangent")
 
             self._collective(validate_cotangent)
-        self._collective(lambda: jax.eval_shape(self._reverse, initial, parameters, first_inputs, adjoint_shape))
+        if n_steps:
+            self._collective(lambda: jax.eval_shape(self._reverse, initial, parameters, first_inputs, adjoint_shape))
         current, final, adjoint = initial, None, None
         parameter_gradient = jax.tree.map(jnp.zeros_like, parameters)
         value = jnp.asarray(0.0)
@@ -646,8 +647,9 @@ class CheckpointedIntegrator:
 
                     def compile_rank():
                         if self._comm.rank == rank:
-                            self._forward.lower(initial, parameters, first_inputs).compile()
-                            self._reverse.lower(initial, parameters, first_inputs, adjoint_shape).compile()
+                            if n_steps:
+                                self._forward.lower(initial, parameters, first_inputs).compile()
+                                self._reverse.lower(initial, parameters, first_inputs, adjoint_shape).compile()
                             self._terminal.lower(initial, parameters).compile()
 
                     self._collective(compile_rank)
