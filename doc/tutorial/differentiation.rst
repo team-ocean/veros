@@ -425,6 +425,12 @@ inventories. Tendency histories follow the same policy. Density, continuity,
 masks, and pressure coefficients are rebuilt. This initialization conserves
 domain inventories and requires a separate equilibrium adjustment.
 
+Pass ``redistribution="components"`` to pool within each connected basin of
+the opened geometry. A disconnected basin outside the opening keeps its
+tracer, momentum, and tendency histories. Each new wet component must connect
+to retained water from which to draw its inventories. The option uses the
+same fixed reference-volume convention as domain pooling.
+
 Every candidate must start from the same closed reference carry. The setup
 must declare ``rebuild_wet_forcing`` with ``supports_compilation=True`` so
 prescribed fields are defined on newly wet cells. Changing either hook

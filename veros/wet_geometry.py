@@ -1,7 +1,7 @@
 """Channel-depth controls and discrete realizations on fixed-size arrays."""
 
 
-def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction):
+def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction, redistribution="domain"):
     import jax.numpy as jnp
     from .core.geometry import bathymetry_geometry
     from .core.numerics import calc_topo_kernel
@@ -9,6 +9,8 @@ def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_
     from .routines import tracing_context
 
     settings, vs = prepared._template.settings, carry.variables
+    if redistribution not in ("domain", "components"):
+        raise ValueError("redistribution must be 'domain' or 'components'")
     if not settings.enable_partial_cells:
         raise ValueError("Channel controls require enable_partial_cells=True before setup")
     if set(conserve) != {"temp", "salt", "momentum"}:
@@ -56,7 +58,21 @@ def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_
             depth = target.variables.ht
         fields = bathymetry_geometry(prepared._make_state(target.variables), jnp.where(channel, depth, vs.ht))
     target = prepared.replace_variables(target, **fields._asdict())
-    target = remap_carry(prepared, carry, target, redistribute=True, forcing=forcing)
+    component_labels = None
+    if redistribution == "components":
+        import jax
+        from .core.geometry import connected_components
+
+        with tracing_context():
+            labels = connected_components(prepared._make_state(target.variables))
+        count = settings.nx * settings.ny + 1
+        old_wet = vs.maskT[2:-2, 2:-2, -1]
+        retained = jax.ops.segment_sum(old_wet.reshape(-1).astype(jnp.int32), labels.reshape(-1), count)
+        supplied = retained[labels] > 0
+        valid &= jnp.all(~target.variables.maskT[2:-2, 2:-2, -1] | supplied)
+        target = jax.tree.map(lambda new, old: jnp.where(valid, new, old), target, carry)
+        component_labels = jnp.pad(jax.lax.stop_gradient(labels), ((2, 2), (2, 2)), constant_values=count - 1)
+    target = remap_carry(prepared, carry, target, redistribute=True, component_labels=component_labels, forcing=forcing)
     return target._replace(
         failure_code=jnp.where((carry.failure_code == 0) & ~valid, 6, carry.failure_code),
         failed_iteration=jnp.where((carry.failure_code == 0) & ~valid, vs.itt, carry.failed_iteration),

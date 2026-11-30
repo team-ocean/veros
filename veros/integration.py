@@ -345,8 +345,13 @@ class PreparedIntegrator:
         realized=False,
         conserve=("temp", "salt", "momentum"),
         minimum_fraction=0.1,
+        redistribution="domain",
     ):
-        """Open selected dry columns by pooling inventories from a fixed closed reference."""
+        """Open selected dry columns by pooling inventories from a closed reference.
+
+        With ``redistribution="components"``, pool within each connected target
+        basin and require each newly wet component to contain prior water.
+        """
         from veros.wet_geometry import opening
 
         self.check_configuration()
@@ -358,6 +363,7 @@ class PreparedIntegrator:
             realized=realized,
             conserve=conserve,
             minimum_fraction=minimum_fraction,
+            redistribution=redistribution,
         )
 
     def bathymetry_bounds(self, carry, *, minimum_fraction=0.1):
