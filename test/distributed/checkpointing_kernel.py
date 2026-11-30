@@ -92,8 +92,22 @@ def serial_compile(function, *args):
     return compiled
 
 
+class TerminalOnlyPrepared(Prepared):
+    def step(self, carry, *, parameters, step_inputs=None):
+        raise AssertionError("a zero-length window must not trace a step")
+
+
 observer_calls = []
 with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
+    zero_driver = CheckpointedIntegrator(TerminalOnlyPrepared(), terminal_objective=terminal)
+    zero = zero_driver.value_and_grad(initial, n_steps=0, parameters=parameters, directory=directory)
+    expected = np.zeros_like(x)
+    expected[2:-2, 2:-2] = 2 * x[2:-2, 2:-2]
+    np.testing.assert_allclose(zero.gradient.variables["x"], expected, rtol=1e-12)
+    np.testing.assert_allclose(zero.parameter_gradient["scale"], 2 * parameters["scale"], rtol=1e-12)
+    assert zero.statistics["forward_steps"] == zero.statistics["reverse_steps"] == 0
+    assert not list(Path(directory).iterdir())
+
     driver = CheckpointedIntegrator(prepared, terminal_objective=terminal, record_objective=record_loss)
     results = []
     for schedule in (

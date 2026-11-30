@@ -612,14 +612,30 @@ def test_unsupported_derivative_fails_before_forward(tmp_path):
 
     observed = []
     driver = CheckpointedIntegrator(OpaqueIntegrator(), terminal_objective=lambda carry: jnp.sum(carry.variables["x"]))
+    initial = toy_initial()
     with pytest.raises(ValueError, match="Pure callbacks do not support JVP"):
         driver.value_and_grad(
-            toy_initial(),
+            initial,
             n_steps=10,
             directory=tmp_path,
             schedule=PeriodicDiskSchedule(10, disk_interval=2),
             observer=lambda index, carry: observed.append(index),
         )
+    assert not observed and not list(tmp_path.iterdir())
+
+    seed = jax.grad(lambda carry: jnp.sum(carry.variables["x"] ** 2), allow_int=True)(initial)
+    result = driver.value_and_grad(
+        initial,
+        n_steps=0,
+        terminal_cotangent=seed,
+        schedule=PeriodicDiskSchedule(0, disk_interval=2),
+        directory=tmp_path,
+        observer=lambda index, carry: observed.append(index),
+    )
+    np.testing.assert_array_equal(result.value, initial.variables["x"].sum())
+    np.testing.assert_array_equal(result.gradient.variables["x"], 1 + 2 * initial.variables["x"])
+    assert result.final is initial
+    assert result.statistics["forward_steps"] == result.statistics["reverse_steps"] == 0
     assert not observed and not list(tmp_path.iterdir())
 
 
