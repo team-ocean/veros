@@ -510,7 +510,8 @@ class CheckpointedIntegrator:
 
         ``terminal_cotangent`` adds a prescribed final-carry cotangent to the
         terminal objective gradient. This supports response VJPs and composition
-        of observation windows without retaining a trajectory's AD tape.
+        of observation windows without retaining a trajectory's AD tape. With MPI,
+        all ranks must supply a cotangent or all must omit it.
         """
         import jax
         import jax.numpy as jnp
@@ -561,6 +562,7 @@ class CheckpointedIntegrator:
                 input_storage,
                 None if checkpoint_device is None else checkpoint_device.platform,
                 step_inputs is not None,
+                terminal_cotangent is not None,
                 repr([(name, np.asarray(parameters[name]).tolist()) for name in shared_parameters]),
                 repr(getattr(self.prepared, "_configuration", None)),
                 repr(getattr(self.prepared, "_runtime_configuration", None)),
@@ -577,7 +579,10 @@ class CheckpointedIntegrator:
             )
             signatures = self._comm.allgather(signature)
             if any(item != signatures[0] for item in signatures):
-                raise ValueError("MPI ranks must agree on configuration, schedules, input storage, and shared controls")
+                raise ValueError(
+                    "MPI ranks must agree on configuration, schedules, input storage, shared controls, "
+                    "and terminal cotangent presence"
+                )
         inputs = None if step_inputs is None else iter(step_inputs)
 
         def read_inputs():
