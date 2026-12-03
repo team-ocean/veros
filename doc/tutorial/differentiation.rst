@@ -147,6 +147,12 @@ do not reconnect derivatives to the computation that produced the file.
 Changing restart paths, the identifier, or description does not require
 repreparation.
 
+An observation taken immediately after a restart read may depend on derived
+fields that the restart file omits. For example, meridional heat transport in
+the research examples uses the Gent--McWilliams streamfunction ``B1_gm``.
+Save the observation or its derived inputs if you need that value at the
+restart time.
+
 Dynamic physical parameters
 ---------------------------
 
