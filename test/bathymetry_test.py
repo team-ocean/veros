@@ -319,7 +319,9 @@ def test_restart_preserves_candidate_geometry(tmp_path):
         object.__setattr__(runtime_settings, "diskless_mode", True)
     basin.prepared.install(basin.initial)
     restart.read_restart(basin.sim.state)
-    for name in ("hfacT", "hfacU", "hfacV", "ht", "hu", "hv", "hur", "hvr", "temp", "u"):
+    for name in ("hfacT", "hfacU", "hfacV", "ht", "hu", "hv", "hur", "hvr"):
+        np.testing.assert_array_equal(basin.sim.state.variables.get(name), final.variables.get(name), err_msg=name)
+    for name in ("temp", "u"):
         np.testing.assert_allclose(
             basin.sim.state.variables.get(name), final.variables.get(name), rtol=1e-12, atol=1e-12, err_msg=name
         )
