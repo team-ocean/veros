@@ -8,6 +8,54 @@ from veros.remapping import remap_cell_averages, remap_column_inventories
 pytestmark = pytest.mark.usefixtures("jax_backend")
 
 
+def test_vertical_grid_restart_rejects_mismatched_widths(tmp_path):
+    import h5py
+    import jax.numpy as jnp
+    from bathymetry_helpers import BathymetryBasin
+    from veros import restart, runtime_settings
+    from veros.io_tools import hdf5 as h5tools
+
+    diskless = runtime_settings.diskless_mode
+    solver = runtime_settings.linear_solver
+    object.__setattr__(runtime_settings, "diskless_mode", True)
+    object.__setattr__(runtime_settings, "linear_solver", "scipy_jax")
+    try:
+        basin = BathymetryBasin()
+        prepared, original = basin.prepared, basin.initial
+        mapped = prepared.with_vertical_grid(original, widths=jnp.array([80.0, 120.0, 85.0, 115.0]))
+        prepared.check_status(mapped)
+        prepared.install(mapped)
+        state = basin.sim.state
+        filename = str(tmp_path / "remapped.h5")
+        with state.settings.unlock():
+            state.settings.restart_input_filename = state.settings.restart_output_filename = filename
+        object.__setattr__(runtime_settings, "diskless_mode", False)
+        restart.write_restart(state, force=True)
+        h5tools._wait_for_disk(filename)
+
+        prepared.install(original)
+        with pytest.raises(RuntimeError, match="vertical layer widths"):
+            restart.read_restart(state)
+        np.testing.assert_array_equal(state.variables.temp, original.variables.temp)
+        np.testing.assert_array_equal(state.variables.dzt, original.variables.dzt)
+
+        prepared.install(prepared.replace_variables(mapped, temp=original.variables.temp))
+        restart.read_restart(state)
+        np.testing.assert_array_equal(state.variables.temp, mapped.variables.temp)
+        np.testing.assert_array_equal(state.variables.dzt, mapped.variables.dzt)
+
+        with h5py.File(filename, "r+") as store:
+            np.testing.assert_array_equal(store.attrs["veros_reference_dzt"], mapped.variables.dzt)
+            del store.attrs["veros_reference_dzt"]
+        prepared.install(original)
+        restart.read_restart(state)
+        np.testing.assert_array_equal(state.variables.temp, mapped.variables.temp)
+        np.testing.assert_array_equal(state.variables.dzt, original.variables.dzt)
+    finally:
+        object.__setattr__(runtime_settings, "diskless_mode", diskless)
+        object.__setattr__(runtime_settings, "linear_solver", solver)
+
+
 def test_moving_levels_preserve_each_history_inventory_and_constant_fields():
     import jax
     import jax.numpy as jnp
