@@ -392,6 +392,10 @@ It preserves nonnegative cell averages and requires the same wet topology.
 Construct other depth-dependent initial profiles or balanced velocities inside
 the objective after updating geometry.
 
+New restart files record the vertical layer widths. Set up the matching
+vertical grid before reading the file. Older files without this metadata
+rely on the setup to supply the matching widths.
+
 ``prepared.with_vertical_grid(initial, widths=widths)`` moves fixed-count levels
 at fixed wet depth. Widths and their derived staggered spacings must be positive.
 Widths must retain the original total depth
