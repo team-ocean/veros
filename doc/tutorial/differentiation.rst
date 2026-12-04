@@ -365,7 +365,9 @@ below the surface. Land depths must be zero. The lower bound preserves at least
 completely. Invalid depths set failure code 4 and freeze the trajectory.
 Geometry persists through continuation, installation, restart output, and
 adjoint checkpoint replay.
-Restart reads require the same reference grid and wet-cell indices.
+Restart reads require the same reference grid and wet-cell indices. The
+partial-cell reader checks the wet-cell indices against the saved fractions
+before restoring state.
 
 ``with_bathymetry`` preserves tracer concentrations, velocities, and tendency
 histories. Construct depth-dependent initial profiles or balanced velocities
