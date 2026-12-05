@@ -783,6 +783,13 @@ VARIABLES = {
         "TKE dissipation",
         active=lambda settings: settings.enable_tke,
     ),
+    "tke_floor_work": Variable(
+        "Power added by the TKE floor",
+        W_GRID,
+        "m^2/s^3",
+        "Numerical correction applied to nonnegative turbulent kinetic energy",
+        active=lambda settings: settings.enable_tke and settings.enable_tke_zero_floor,
+    ),
     "tke_surf_corr": Variable(
         "Correction of TKE surface flux",
         T_HOR,
@@ -797,6 +804,19 @@ VARIABLES = {
         "meso-scale energy",
         write_to_restart=True,
         active=lambda settings: settings.enable_eke,
+    ),
+    "eke_transport_cfl": Variable(
+        "Maximum EKE outflow fraction per transport substep",
+        None,
+        "1",
+        active=lambda settings: settings.enable_eke and settings.eke_transport_substeps > 0,
+    ),
+    "eke_floor_work": Variable(
+        "Power added by the EKE floor",
+        W_GRID,
+        "m^2/s^3",
+        "Numerical correction for negative eddy kinetic energy",
+        active=lambda settings: settings.enable_eke and settings.enable_eke_zero_floor,
     ),
     "deke": Variable(
         "meso-scale energy tendency",

@@ -120,6 +120,14 @@ class Energy(VerosDiagnostic):
 
     def __init__(self, state):
         self.output_variables = DEFAULT_OUTPUT_VARS.copy()
+        self.var_meta = self.var_meta.copy()
+        for reservoir in ("tke", "eke"):
+            if state.settings.get(f"enable_{reservoir}_zero_floor"):
+                key = f"{reservoir}_floor_work_m"
+                self.var_meta[key] = Variable(
+                    f"Power added by the {reservoir.upper()} floor", None, "W", write_to_restart=True
+                )
+                self.output_variables.append(key)
 
     def initialize(self, state):
         self.initialize_variables(state)
@@ -242,6 +250,12 @@ def diagnose_kernel(state):
 
     def mean_w(var):
         return global_sum(npx.sum(var[2:-2, 2:-2, :] * vol_w))
+
+    floor_diagnostics = {}
+    if settings.enable_tke_zero_floor:
+        floor_diagnostics["tke_floor_work_m"] = mean_w(vs.tke_floor_work)
+    if settings.enable_eke_zero_floor:
+        floor_diagnostics["eke_floor_work_m"] = mean_w(vs.eke_floor_work)
 
     mdiss_vmix = mean_w(vs.P_diss_v)
     mdiss_nonlin = mean_w(vs.P_diss_nonlin)
@@ -400,4 +414,5 @@ def diagnose_kernel(state):
         eke_iw_m=eke_diss,
         cabb_m=mdiss_nonlin,
         cabb_iso_m=mdiss_hmix + mdiss_iso,
+        **floor_diagnostics,
     )

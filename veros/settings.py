@@ -126,6 +126,7 @@ SETTINGS = {
     "enable_tke_AB_time_stepping": Setting(True, bool, "use Adams–Bashforth for advection"),
     "enable_tke_upwind_advection": Setting(False, bool, ""),
     "enable_tke_hor_diffusion": Setting(False, bool, ""),
+    "enable_tke_zero_floor": Setting(False, bool, "Apply a diagnosed zero floor after the TKE update"),
     "K_h_tke": Setting(2000.0, float, "lateral diffusivity for tke"),
     # EKE
     "enable_eke": Setting(False, bool, ""),
@@ -140,6 +141,10 @@ SETTINGS = {
     "enable_eke_dst3_advection": Setting(False, bool, "use third-order direct space-time advection"),
     "enable_eke_AB_time_stepping": Setting(True, bool, "use Adams–Bashforth for advection"),
     "enable_eke_upwind_advection": Setting(False, bool, ""),
+    "eke_transport_substeps": Setting(
+        0, int, "Substeps for split upwind EKE transport, or zero to use legacy transport"
+    ),
+    "enable_eke_zero_floor": Setting(False, bool, "Apply a diagnosed zero floor after split EKE transport"),
     "enable_eke_isopycnal_diffusion": Setting(False, bool, "use K_gm also for isopycnal diffusivity"),
     # Restarts
     "restart_input_filename": Setting(
@@ -164,6 +169,20 @@ SETTINGS = {
 
 
 def check_setting_conflicts(settings):
+    if settings.enable_tke_zero_floor and not settings.enable_tke:
+        raise ValueError("The TKE zero floor requires TKE")
+    if settings.enable_eke_zero_floor and not settings.eke_transport_substeps:
+        raise ValueError("The EKE zero floor requires split EKE transport")
+    if settings.eke_transport_substeps < 0:
+        raise ValueError("EKE transport substeps must be nonnegative")
+    if settings.eke_transport_substeps and (
+        not settings.enable_eke
+        or settings.enable_eke_superbee_advection
+        or settings.enable_eke_dst3_advection
+        or settings.enable_eke_upwind_advection
+    ):
+        raise ValueError("Split EKE transport requires EKE and replaces the legacy EKE advection options")
+
     if settings.enable_idemix_hor_diffusion_iter and settings.idemix_hor_diffusion_iter < 1:
         raise ValueError("IDEMIX lateral diffusion requires at least one substep")
 

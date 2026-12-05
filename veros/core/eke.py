@@ -3,7 +3,8 @@ from veros.core.operators import numpy as npx
 from veros import veros_kernel, veros_routine, KernelOutput
 from veros.variables import allocate
 from veros.core import utilities, advection
-from veros.core.operators import update, update_add, at
+from veros.core.operators import update, update_add, at, for_loop
+from veros.distributed import global_max
 
 
 @veros_routine
@@ -87,7 +88,81 @@ def set_eke_diffusivities_kernel(state):
 @veros_routine
 def integrate_eke(state):
     vs = state.variables
-    vs.update(integrate_eke_kernel(state))
+    output = integrate_eke_kernel(state)
+    if state.settings.eke_transport_substeps:
+        cfl = global_max(output.eke_transport_cfl)
+        if not cfl <= 1:
+            raise RuntimeError(f"EKE transport CFL is {float(cfl):g}. Increase eke_transport_substeps.")
+        output = output._replace(eke_transport_cfl=cfl)
+    vs.update(output)
+
+
+@veros_kernel
+def transport_eke(state, energy):
+    """Apply donor-cell advection and lateral diffusion to the updated EKE."""
+    vs = state.variables
+    settings = state.settings
+    width = vs.dzw[None, None, :]
+    volume_width = update(width, at[..., -1], width[..., -1] * 0.5)
+    west = (slice(1, -2), slice(2, -2))
+    east = (slice(2, -1), slice(2, -2))
+    south = (slice(2, -2), slice(1, -2))
+    north = (slice(2, -2), slice(2, -1))
+    owned = (slice(2, -2), slice(2, -2))
+
+    wet_x = vs.maskW[west] & vs.maskW[east]
+    wet_y = vs.maskW[south] & vs.maskW[north]
+    wet_z = vs.maskW[owned][..., :-1] & vs.maskW[owned][..., 1:]
+    length_x = vs.dyt[None, 2:-2, None]
+    length_y = vs.dxt[2:-2, None, None] * vs.cosu[None, 1:-2, None]
+
+    # W-grid velocities are normalized by the nominal width, including at the surface.
+    adv_x = npx.where(wet_x, vs.u_wgrid[west] * length_x * width, 0)
+    adv_y = npx.where(wet_y, vs.v_wgrid[south] * length_y * width, 0)
+    adv_z = npx.where(wet_z, vs.w_wgrid[owned][..., :-1] * vs.area_t[owned][..., None], 0)
+
+    diff_x = npx.where(
+        wet_x,
+        0.5
+        * npx.maximum(500.0, vs.K_gm[west] + vs.K_gm[east])
+        * length_x
+        * volume_width
+        / (vs.dxu[1:-2, None, None] * vs.cost[None, 2:-2, None]),
+        0,
+    )
+    diff_y = npx.where(
+        wet_y,
+        0.5 * npx.maximum(500.0, vs.K_gm[south] + vs.K_gm[north]) * length_y * volume_width / vs.dyu[None, 1:-2, None],
+        0,
+    )
+    eastward = diff_x + npx.maximum(adv_x, 0)
+    westward = diff_x + npx.maximum(-adv_x, 0)
+    northward = diff_y + npx.maximum(adv_y, 0)
+    southward = diff_y + npx.maximum(-adv_y, 0)
+    upward = npx.pad(npx.maximum(adv_z, 0), ((0, 0), (0, 0), (0, 1)))
+    downward = npx.pad(npx.maximum(-adv_z, 0), ((0, 0), (0, 0), (1, 0)))
+
+    dt = settings.dt_tracer / settings.eke_transport_substeps
+    dt_per_volume = dt / (vs.area_t[owned][..., None] * volume_width)
+    outgoing_fraction = dt_per_volume * (
+        eastward[1:] + westward[:-1] + northward[:, 1:] + southward[:, :-1] + upward + downward
+    )
+    retained = npx.where(outgoing_fraction <= 1, 1 - outgoing_fraction, npx.nan)
+
+    def substep(_, energy):
+        energy = utilities.enforce_boundaries(energy, settings.enable_cyclic_x)
+        interior = energy[owned]
+        incoming = (
+            eastward[:-1] * energy[1:-3, 2:-2]
+            + westward[1:] * energy[3:-1, 2:-2]
+            + northward[:, :-1] * energy[2:-2, 1:-3]
+            + southward[:, 1:] * energy[2:-2, 3:-1]
+        )
+        incoming = update_add(incoming, at[..., 1:], upward[..., :-1] * interior[..., :-1])
+        incoming = update_add(incoming, at[..., :-1], downward[..., 1:] * interior[..., 1:])
+        return update(energy, owned, retained * interior + dt_per_volume * incoming)
+
+    return for_loop(0, settings.eke_transport_substeps, substep, energy), npx.max(outgoing_fraction)
 
 
 @veros_kernel
@@ -164,6 +239,19 @@ def integrate_eke_kernel(state):
     """
     vs.eke_diss_iw = c_int * vs.eke[:, :, :, vs.taup1]
     vs.eke_diss_tke = update(vs.eke_diss_tke, at[...], 0.0)
+
+    if settings.eke_transport_substeps:
+        energy, cfl = transport_eke(state, vs.eke[..., vs.taup1])
+        conditional_outputs.update(eke_transport_cfl=cfl)
+        if settings.enable_eke_zero_floor:
+            interior = energy[2:-2, 2:-2]
+            correction = npx.where(water_mask, npx.maximum(-interior, 0), 0)
+            energy = update_add(energy, at[2:-2, 2:-2], correction)
+            conditional_outputs.update(
+                eke_floor_work=update(vs.eke_floor_work, at[2:-2, 2:-2], correction / settings.dt_tracer)
+            )
+        vs.eke = update(vs.eke, at[..., vs.taup1], energy)
+        return KernelOutput(eke=vs.eke, eke_diss_iw=vs.eke_diss_iw, eke_diss_tke=vs.eke_diss_tke, **conditional_outputs)
 
     """
     add tendency due to lateral diffusion
