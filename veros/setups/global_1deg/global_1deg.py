@@ -63,9 +63,7 @@ class GlobalOneDegreeSetup(VerosSetup):
         settings.mxl_min = 1e-8
         settings.tke_mxl_choice = 1
         settings.kappaM_min = 2e-4
-        settings.kappaH_min = 2e-5
-        settings.enable_kappaH_profile = True
-        settings.enable_tke_superbee_advection = True
+        settings.enable_tke_zero_floor = True
 
         # eke
         settings.enable_eke = True
@@ -75,15 +73,15 @@ class GlobalOneDegreeSetup(VerosSetup):
         settings.eke_cross = 2.0
         settings.eke_crhin = 1.0
         settings.eke_lmin = 100.0
-        settings.enable_eke_superbee_advection = True
+        settings.eke_transport_substeps = 1
+        settings.enable_eke_zero_floor = True
         settings.enable_eke_isopycnal_diffusion = True
 
         # idemix
-        settings.enable_idemix = False
+        settings.enable_idemix = True
         settings.enable_eke_diss_surfbot = True
         settings.eke_diss_surfbot_frac = 0.2
-        settings.enable_idemix_superbee_advection = True
-        settings.enable_idemix_hor_diffusion = True
+        settings.enable_idemix_hor_diffusion_iter = True
 
         # custom variables
         state.dimensions["nmonths"] = 12
@@ -274,10 +272,14 @@ class GlobalOneDegreeSetup(VerosSetup):
             average_vars += ["kappa_gm", "K_diss_gm"]
         if settings.enable_tke:
             average_vars += ["tke", "Prandtlnumber", "mxl", "tke_diss", "forc_tke_surface", "tke_surf_corr"]
+        if settings.enable_tke and settings.enable_tke_zero_floor:
+            average_vars += ["tke_floor_work"]
         if settings.enable_idemix:
             average_vars += ["E_iw", "forc_iw_surface", "forc_iw_bottom", "iw_diss", "c0", "v0"]
         if settings.enable_eke:
             average_vars += ["eke", "K_gm", "L_rossby", "L_rhines"]
+        if settings.enable_eke_zero_floor:
+            average_vars += ["eke_floor_work"]
 
         state.diagnostics["averages"].output_variables = average_vars
         state.diagnostics["cfl_monitor"].output_frequency = 86400.0
