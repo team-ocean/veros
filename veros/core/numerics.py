@@ -155,6 +155,8 @@ def calc_grid(state):
     calc_grid_spacings(state)
 
     vs = state.variables
+    if not npx.all(npx.isfinite(vs.dzw) & (vs.dzw > 0)):
+        raise ValueError("Vertical tracer-center spacings (dzw) must be finite and positive. Check the layer widths (dzt).")
     vs.update(calc_grid_metrics_kernel(state))
 
 
