@@ -30,6 +30,7 @@ overrides restore the original closure settings and diagnostic fields::
     enable_idemix_superbee_advection=True
     enable_kappaH_profile=True
     kappaH_min=2e-5
+    enable_take_P_diss_adv_from_tke=True
     enable_tke_superbee_advection=True
     enable_tke_zero_floor=False
     enable_eke_superbee_advection=True

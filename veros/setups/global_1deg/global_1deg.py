@@ -57,6 +57,7 @@ class GlobalOneDegreeSetup(VerosSetup):
 
         # tke
         settings.enable_tke = True
+        settings.enable_take_P_diss_adv_from_tke = False
         settings.c_k = 0.1
         settings.c_eps = 0.7
         settings.alpha_tke = 30.0
