@@ -21,6 +21,25 @@ def test_zero_square_root_derivative(dtype):
 
 
 @pytest.mark.parametrize("dtype", ("float32", "float64"))
+def test_clamped_arccosh(dtype):
+    from veros.core.operators import safe_arccosh
+
+    values = np.array([0, 1, 2, np.nan], dtype=dtype)
+    expected = np.arccosh(np.maximum(1, values))
+    np.testing.assert_allclose(safe_arccosh(values), expected, rtol=1e-7, equal_nan=True)
+
+    if runtime_settings.backend == "jax":
+        import jax
+        import jax.numpy as jnp
+
+        finite_values = jnp.asarray(values[:-1])
+        gradient = jax.jit(jax.grad(lambda x: safe_arccosh(x).sum()))(finite_values)
+        _, tangent = jax.jit(lambda x: jax.jvp(safe_arccosh, (x,), (jnp.ones_like(x),)))(finite_values)
+        np.testing.assert_allclose(gradient, [0, 0, 1 / np.sqrt(3)], rtol=1e-7)
+        np.testing.assert_allclose(tangent, gradient, rtol=1e-7)
+
+
+@pytest.mark.parametrize("dtype", ("float32", "float64"))
 def test_small_denominator_derivatives(dtype):
     if runtime_settings.backend != "jax":
         pytest.skip("operator derivatives require JAX")

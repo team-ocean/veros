@@ -22,6 +22,12 @@ def safe_sqrt(value):
     return numpy.where(zero, 0, numpy.sqrt(numpy.where(zero, 1, value)))
 
 
+def safe_arccosh(value):
+    """Clamped inverse hyperbolic cosine with a zero derivative at and below one."""
+    clamped = value <= 1
+    return numpy.where(clamped, 0, numpy.arccosh(numpy.where(clamped, 2, value)))
+
+
 def stable_divide(numerator, denominator):
     """Division whose derivative avoids squaring small denominators."""
     return numerator / denominator
