@@ -1,10 +1,11 @@
 # Shadowing evaluation for Veros statistical responses
 
-This is an early investigation in workstream 7 of the
-[optimization implementation plan](optimization-implementation-plan.md).
-Its target is sensitivity of long-time ocean statistics to persistent physical
-controls. It does not replace a finite-trajectory derivative with fixed initial
-conditions, or resolve the documented neutral-slope conditioning problems.
+This candidate-method study supports conditional M4b in the
+[implementation and research plan](optimization-implementation-plan.md).
+The [support status](optimization-completion-gates.md) records the current ocean
+prerequisites. Periodic invariant responses form M4a's separate basin baseline.
+The target here is full sensitivity of long-time chaotic ocean statistics to
+persistent controls. Finite-trajectory derivatives retain their own definition.
 
 ## Question and candidates
 
@@ -14,16 +15,17 @@ those configurations actually exhibit chaotic variability before selecting a
 chaotic-response method. Stable equilibria and cycles retain their implicit
 response methods.
 
-Start with these candidates:
+The [reference-system comparisons](chaotic-response-feasibility.md) already
+exercise the following methods within their declared scopes:
 
 - [NILSS](https://doi.org/10.1016/j.jcp.2017.06.033), a tangent method that limits
-  its least-squares calculation to an unstable subspace. Use it as a prototype
-  for a small number of control directions and several observables.
+  its least-squares calculation to an unstable subspace. Its control/objective
+  scaling suits a small number of directions and several observables.
 - [NILSAS](https://doi.org/10.1016/j.jcp.2019.06.035), an adjoint method suitable
-  for a few scalar objectives and many controls. Evaluate it for forcing,
-  calibration, closure, and geometry objectives after the tangent prototype.
+  for a few scalar objectives and many controls.
 - Full least-squares shadowing on small test systems as a numerical comparison,
-  and ensemble finite differences as an independent statistical check.
+  and ensemble finite differences as an independent statistical check and a
+  candidate primary ocean estimator for small control sets.
 
 Shadowing alone is not automatically the complete derivative of the physical
 invariant statistics. [Ni, 2021](https://doi.org/10.1137/20M1388255) identifies an
@@ -35,17 +37,17 @@ its assumptions and implementation cost with ensemble alternatives.
 
 ## Evaluation sequence
 
-1. Establish an understood stable system and small chaotic test systems with
-   independently resolved statistical responses. Include a case that exposes
-   shadowing bias. Lorenz systems can be useful experiments but are not an
-   automatic proof of estimator correctness.
-2. Measure tangent growth, leading Lyapunov exponents, near-neutral directions,
-   correlation times, and sampling uncertainty in representative ocean runs.
-   Estimate the unstable-subspace dimension and resulting memory/work cost.
-3. Prototype segmented tangent propagation and QR orthogonalization using the
-   existing per-step JIT. Add the inhomogeneous parameter tangent and the
-   constrained least-squares solve. Segmentation for conditioning is independent
-   of block compilation.
+1. Reuse the completed stable, density-response, and nonintrusive reference
+   comparisons. Preserve the test exposing shadowing bias. New estimator
+   variants need independent full-response references before ocean adoption.
+2. Establish credible stationary ocean sampling with calendar-matched windows,
+   changed starts, longer preparation, correlation times, and uncertainty.
+   Measure an independent finite-response signal at multiple perturbation sizes.
+   Stop or reformulate if adjustment or sampling noise prevents interpretation.
+3. Budget tangent growth, leading Lyapunov exponents, near-neutral directions,
+   unstable-subspace dimension, and full workflow cost. Compare forward ensemble
+   response with a scalable full-response candidate before further implementation.
+   Add ocean segmentation and QR only where this comparison justifies them.
 4. Specify the differentiated state, including necessary multistep histories,
    and handle fixed inventories and gauges consistently. Account for periodic
    forcing phase and any neutral time direction according to the chosen method.
@@ -54,7 +56,7 @@ its assumptions and implementation cost with ensemble alternatives.
    integration lengths, starting states, and forcing phases. Validate against
    long independent forward ensembles at multiple finite-difference scales,
    separating sampling error from systematic bias.
-6. Prototype the adjoint variant when its control/objective scaling is useful.
+6. Extend the adjoint variant when its control/objective scaling is useful.
    Reuse the existing VJP and checkpoint infrastructure while adding the
    shadowing constraints. Measure orthogonalization, replay, and least-squares
    costs as well as numerical timestep costs.
@@ -75,7 +77,8 @@ bifurcations invalidate a local response description, report that limitation.
 A derivative within one attractor does not establish transition probabilities
 or the response of an ensemble spanning multiple regimes.
 
-The first deliverable is a comparative feasibility report. It should decide
-whether NILSS/NILSAS is adequate, whether the unstable response contribution
-must be included, or whether another estimator is preferable before committing
-to a production statistical_response implementation.
+The next ocean deliverable is a bounded comparative feasibility report with a
+decision to continue, reformulate, or defer. It must account for full response,
+sampling precision, and cost before committing to an ocean estimator. An
+unresolved report leaves that capability open. Completed reference benchmarks
+do not establish ocean support.

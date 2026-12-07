@@ -409,9 +409,11 @@ def test_traceable_plugin_and_hook():
         sim.step(sim.state)
     assert_variables_equal(final.variables, sim.state.variables)
     gradient = jax.grad(
-        lambda a: prepared.advance(prepared.replace_variables(initial, t_star=a * initial.variables.t_star), n_steps=3)[
-            0
-        ].variables.plugin_total
+        lambda a: (
+            prepared.advance(prepared.replace_variables(initial, t_star=a * initial.variables.t_star), n_steps=3)[
+                0
+            ].variables.plugin_total
+        )
     )(1.0)
     assert np.isfinite(gradient) and abs(gradient) > 1e-6
 

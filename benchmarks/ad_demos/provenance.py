@@ -108,7 +108,11 @@ def collect(config, *, source_directory=None):
         platform=platform.platform(),
         cpu_model=cpu_model,
         logical_cpus=os.cpu_count(),
-        devices=[str(device) for device in sys.modules["jax"].devices()] if "jax" in sys.modules else None,
+        devices=(
+            [str(device) for device in sys.modules["jax"].devices()]
+            if runtime_settings.backend == "jax" and "jax" in sys.modules
+            else None
+        ),
         cpu_affinity=sorted(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else None,
         environment={
             key: os.environ.get(key)

@@ -150,12 +150,14 @@ def least_squares(
                     )
                 ),
                 rmatvec=lambda w: (
-                    np.asarray(
-                        residual.vjp(jnp.asarray(point), jnp.asarray(w[: r.size].reshape(residual_values.shape)))[1]
+                    (
+                        np.asarray(
+                            residual.vjp(jnp.asarray(point), jnp.asarray(w[: r.size].reshape(residual_values.shape)))[1]
+                        )
+                        + np.sqrt(prior_precision) * w[r.size :]
                     )
-                    + np.sqrt(prior_precision) * w[r.size :]
-                )
-                / scaling,
+                    / scaling
+                ),
             )
             augmented = np.concatenate((r, np.sqrt(prior_precision) * point))
             gradient = operator.rmatvec(augmented) * scaling

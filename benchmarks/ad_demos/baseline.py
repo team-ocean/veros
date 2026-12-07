@@ -1,4 +1,4 @@
-"""Opt-in response profiling and inverse-problem diagnostics."""
+"""Opt-in M0 response profiling and supporting failure investigations."""
 
 import argparse
 import datetime
@@ -16,7 +16,7 @@ import numpy as np
 
 from .__main__ import write_result
 from .common import Checks
-from .matrix import CASES
+from .matrix import CASES, missing_capabilities
 
 
 def configure(device="cpu"):
@@ -52,7 +52,7 @@ def profile(config, report, save):
         divide = neutral.stable_divide
 
         def controlled_divide(numerator, denominator):
-            # Restrict the surface-only diagnostic control to the 15-level setup.
+            # The existing surface probe identifies these full-depth stencils.
             if numerator.shape[-1] == 15:
                 numerator = numerator.at[..., -1].set(0)
                 denominator = denominator.at[..., -1].set(-1)
@@ -450,9 +450,80 @@ def guarded(command, destination, *, timeout, memory_mib, reserve_mib):
     return report
 
 
+def geometry_settings(setup, physics):
+    """Exercise the actual partial-cell guard before grid or asset initialization."""
+    from veros.settings import check_setting_conflicts
+
+    if setup == "acc":
+        from veros.setups.acc_basic import ACCBasicSetup as Setup
+    else:
+        from veros.setups.global_4deg import GlobalFourDegreeSetup as Setup
+    simulation = Setup()
+    settings = simulation.state.settings
+    with settings.unlock():
+        simulation.set_parameter(simulation.state)
+        settings.enable_partial_cells = True
+        settings.enable_streamfunction = False
+        if physics == "fixed":
+            settings.enable_tke = settings.enable_eke = settings.enable_idemix = False
+            settings.kappaH_0 = 1e-5
+    try:
+        check_setting_conflicts(settings)
+    except ValueError as error:
+        return dict(setup=setup, physics=physics, settings=dict(settings.items()), error=str(error))
+    return dict(setup=setup, physics=physics, settings=dict(settings.items()), error=None)
+
+
+def checklist(results):
+    """Index every cell by observed failures and blockers beyond its API gate."""
+    from veros.integration import PreparedIntegrator
+
+    indexed = {result["demo"]: result for result in results}
+    rows = []
+    for name, case in CASES.items():
+        result = indexed.get(name, {})
+        hidden = []
+        if case.task == "geometry":
+            hidden.append(
+                "partial-cell settings reject neutral/skew mixing, TKE, energy conservation, and other enabled physics"
+            )
+            hidden.append("independent refined-grid projection and discrete geometry realization remain unvalidated")
+        if case.task == "closure":
+            hidden.append(
+                "no independent refined-model tendency/reference dataset or conservative closure budget validation"
+            )
+        if case.response in ("equilibrium", "seasonal"):
+            hidden.append(
+                "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+            )
+        if case.response == "statistics":
+            hidden.append(
+                "no validated invariant estimator, independent ensemble derivative, or resolved sampling uncertainty"
+            )
+        if case.response == "trajectory":
+            hidden.append(
+                "matrix objective uses direct trajectory AD; checkpoint adapter and scientific-window resource evidence remain required"
+            )
+        rows.append(
+            dict(
+                case=name,
+                task=case.task,
+                response=case.response,
+                status=result.get("status", "unmeasured"),
+                missing_capabilities=missing_capabilities(PreparedIntegrator, case),
+                hidden_blockers=hidden,
+                failed_checks=[item["name"] for item in result.get("checks", []) if not item["passed"]],
+                seconds=result.get("seconds"),
+                peak_rss_mib=result.get("peak_rss_mib"),
+                evidence=f"smoke/{name}.json" if result else None,
+            )
+        )
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--lane", choices=("profile", "diagnose"), required=True)
+    parser.add_argument("--lane", choices=("profile", "diagnose", "checklist"), required=True)
     parser.add_argument(
         "--global", dest="global_run", action="store_true", help="explicitly enable expensive global profiles"
     )
@@ -511,6 +582,43 @@ def main():
         or any(not np.isfinite(value) or value <= 0 for value in args.fd_epsilons)
     ):
         parser.error("provide at least two distinct finite positive finite-difference perturbations")
+    if args.lane == "checklist":
+        configure()
+        results = json.loads((args.output / "smoke/summary.json").read_text())["results"]
+        rows = checklist(results)
+        physics = [
+            geometry_settings(setup, physics) for setup in ("acc", "global_4deg") for physics in ("default", "fixed")
+        ]
+        indexed = {result["demo"]: result for result in results}
+        for row in rows:
+            result = indexed.get(row["case"], {})
+            row["optimizer"] = result.get("metrics", {}).get("optimizer")
+            row["identifiability"] = result.get("metrics", {}).get("identifiability")
+            diagnosis = args.output / "diagnosis" / f"{row['case']}.json"
+            if diagnosis.exists():
+                row["diagnostic_evidence"] = str(diagnosis.relative_to(args.output))
+        global_evidence = []
+        for path in sorted(args.output.rglob("global_4deg-*.json")):
+            result = json.loads(path.read_text())
+            global_evidence.append(
+                dict(
+                    evidence=str(path.relative_to(args.output)),
+                    config=result["config"],
+                    status=result["status"],
+                    error=result.get("error"),
+                    stop_reason=result.get("stop_reason"),
+                    failed_checks=[item["name"] for item in result.get("checks", []) if not item["passed"]],
+                )
+            )
+        write_result(
+            args.output / "dependency-checklist.json",
+            dict(
+                cases=rows,
+                partial_cell_guards=physics,
+                global_profile_evidence=global_evidence,
+            ),
+        )
+        return int(any(row["status"] == "unmeasured" for row in rows))
     args.output.mkdir(parents=True, exist_ok=True)
     base = dict(
         mode="smoke",
@@ -558,7 +666,7 @@ def main():
             jobs.append((name, dict(base, case=name)))
     results = []
     for name, config in jobs:
-        print(f"Running {name}", flush=True)
+        print(f"Running M0 {name}", flush=True)
         destination = args.output / f"{name}.json"
         destination.unlink(missing_ok=True)
         result = guarded(

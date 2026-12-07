@@ -5,10 +5,12 @@ is the seven-class taxonomy. The response axis separates stable equilibria from
 adjusted seasonal cycles, giving 35 cells. Nine additional experiments cover
 focused scientific cases and infrastructure.
 
-The [implementation requirements](../../doc/design/optimization-capabilities.md)
-describe the numerical features and validation needed to complete the suite.
-The [implementation plan](../../doc/design/optimization-implementation-plan.md)
-sets out their delivery order and acceptance gates.
+The [capability requirements](../../doc/design/optimization-capabilities.md)
+describe the numerical features and validation these programs use.
+The [implementation and research plan](../../doc/design/optimization-implementation-plan.md)
+sets priorities, experiment budgets, and completion criteria. The
+[support status](../../doc/design/optimization-completion-gates.md) is the
+authoritative summary of recorded scopes and unresolved gates.
 The [AMOC resilience proposal](../../doc/design/amoc-resilience-research.md)
 provides a scientific target that combines several matrix cells.
 
@@ -36,6 +38,14 @@ VEROS_ASSET_DIR=/path/to/assets python -m benchmarks.ad_demos --demo matrix \
 fixtures. Acceptance requires the global configuration for these scientific
 cases. Small ACC runs exercise their numerical workflow. The opt-in pytest lane
 contains all 44 demos and treats every unmet requirement as an ordinary failure.
+
+The matrix is a coverage framework. Scoped basin studies and completed scientific
+target misses retain their own outcomes; they do not complete the original
+global acceptance lane. New configurations or formulations require separate
+experiment specifications. Research investigations can be continued, reformulated,
+or deferred at an explicit budget, leaving unsupported capabilities visible.
+Support synthesis and selected scientific studies need their applicable gates,
+without waiting for unrelated matrix combinations.
 
 ## Scientific questions and experiments
 
@@ -106,9 +116,41 @@ experiments. Event thresholds are frozen from baseline climate mean plus two
 standard deviations, with a floor of one observation-scale unit. Exceedances
 use a sigmoid of width one such unit. They are smooth event proxies.
 
+The complete `sensitivity_statistics` case passes all eighteen checks on the
+forced dissipative `adjusted_basin` study configuration, using the explicit
+`invariant_periodic` method. Its mean, variance, and smooth-event products have
+independent forward checks. This configuration has a stable periodic invariant
+distribution. Global or chaotic invariant response remains unverified. The
+source-keyed record is
+[`statistics-sensitivity/result.json`](../results/optimization-continuation/statistics-sensitivity/result.json).
+The same basin's complete `calibration_statistics` case passes all thirty-three
+checks, including fitted-branch verification, in
+[`statistics-calibration/result.json`](../results/optimization-continuation/statistics-calibration/result.json).
+Its six-control `estimation_statistics` case also passes all thirty-three checks,
+including fitted-branch diagnostics, in
+[`statistics-estimation/result.json`](../results/optimization-continuation/statistics-estimation/result.json).
+The basin's `perturbation_statistics` case completes all sixty-seven checks in
+[`statistics-perturbation-forward-resume/result.json`](../results/optimization-continuation/statistics-perturbation-forward-resume/result.json).
+Sixty-five pass, including heat/event improvement, independent derivatives,
+and selected-branch verification. Three converged feasibility searches reach
+about 5.53% overturning reduction; the required 10% target and complementarity
+check fail. These searches do not certify global infeasibility. The original
+stops and verified continuation lineage remain in the evidence audit.
+
+The published typed-CUDA build supports a one-step checkpoint product for one
+geometry direction under the default neutral policy. The original nonstable
+thirty-day inverse loss remains unverified after its two fallback radii fail
+to agree under the original tolerance. A separate full-carry restart replays
+the published path from day 10 to day 20 bitwise. The optional TKE policy
+suppresses the diagnosed focal activation and changes diffusivity across the
+wet interior. The fixed-domain grid study retains a verified lower-bound
+score improvement and fails its finite-prediction and fitting prerequisites.
+[Geometry trajectory evidence](../../doc/paper/veros-experiments.md#32-trajectory-geometry-geometry_trajectory) ·
+[Fixed-grid prediction evidence](../results/optimization-continuation/fixed-grid-finite-prediction-v1-verification.json)
+
 ## Extension contracts
 
-The following methods extend `PreparedIntegrator` with response and reference contracts.
+The names below specify proposed extensions to `PreparedIntegrator`.
 `responses.py` and `research.py` contain their callers. Missing callables are
 reported as failed requirements before expensive model setup. After the
 callables exist, the same program proceeds through model evaluations,

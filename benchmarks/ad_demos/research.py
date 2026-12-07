@@ -121,9 +121,9 @@ def fit_controls(response, checks, *, geometry=False, initial_point=None):
 
     residual = response.function(
         lambda values, z: (
-            (values[..., train_indices] - target[..., train_indices]) / scale[..., train_indices]
-        ).reshape(-1)
-        * jnp.sqrt(2 / target[..., train_indices].size)
+            ((values[..., train_indices] - target[..., train_indices]) / scale[..., train_indices]).reshape(-1)
+            * jnp.sqrt(2 / target[..., train_indices].size)
+        )
     )
     # Exact synthetic observations test recovery without shrinkage bias.
     loss = response.function(lambda values, z: 0.5 * jnp.sum(residual.function(values, z) ** 2))

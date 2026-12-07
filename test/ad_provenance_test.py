@@ -1,8 +1,12 @@
 """Archived numerical sources must describe the imported physical package."""
 
 import hashlib
+import sys
+from types import SimpleNamespace
 from pathlib import Path
 import zipfile
+
+import pytest
 
 
 def test_provenance_captures_an_imported_package_outside_the_checkout(tmp_path, monkeypatch):
@@ -45,3 +49,32 @@ def test_checkout_provenance_retains_numerical_source_names():
         result["source_sha256"]["veros/core/friction.py"]
         == hashlib.sha256((package / "core/friction.py").read_bytes()).hexdigest()
     )
+
+
+@pytest.mark.parametrize("backend", ("numpy", "jax"))
+def test_device_inventory_only_queries_the_active_jax_backend(tmp_path, monkeypatch, backend):
+    from benchmarks.ad_demos import provenance
+
+    package = tmp_path / "veros"
+    package.mkdir()
+    source = package / "__init__.py"
+    source.write_text("# fixture\n")
+    settings = SimpleNamespace(
+        backend=backend, device="cpu", float_type="float64", use_special_tdma=False, linear_solver="scipy"
+    )
+    monkeypatch.setitem(sys.modules, "veros", SimpleNamespace(__file__=str(source), runtime_settings=settings))
+    queries = []
+
+    def devices():
+        queries.append(backend)
+        if backend == "numpy":
+            pytest.fail("NumPy provenance initialized the incidental JAX backend")
+        return ["test-cpu"]
+
+    monkeypatch.setitem(sys.modules, "jax", SimpleNamespace(devices=devices))
+    monkeypatch.setattr(provenance.subprocess, "check_output", lambda *args, **kwargs: "")
+    monkeypatch.setattr(provenance.platform, "platform", lambda: "test-platform")
+    report = provenance.collect(dict(setup="fixture"))
+    assert report["devices"] == (["test-cpu"] if backend == "jax" else None)
+    assert queries == (["jax"] if backend == "jax" else [])
+    assert report["runtime"]["backend"] == backend

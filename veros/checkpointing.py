@@ -220,19 +220,24 @@ def validate_schedule(schedule):
 
 
 class CheckpointStore:
-    """Exact PyTree checkpoints in host RAM or temporary NumPy archives.
+    """Exact PyTree checkpoints in host/device RAM or temporary NumPy archives.
 
     Use as a context manager. Array-only archives occupy an owned subdirectory
     of ``directory`` and are removed on exit. Tree structure stays in the process.
+    ``ram_device`` selects a JAX device for independent RAM copies. Slot and byte
+    budgets count the checkpoint payload in the selected RAM location.
     """
 
-    def __init__(self, template, *, ram_checkpoints, directory=None, disk_checkpoints=None, max_ram_bytes=None):
+    def __init__(
+        self, template, *, ram_checkpoints, directory=None, disk_checkpoints=None, max_ram_bytes=None, ram_device=None
+    ):
         import jax
         import numpy as np
 
         self.ram_checkpoints = _integer(ram_checkpoints, "ram_checkpoints")
         self.disk_checkpoints = None if disk_checkpoints is None else _integer(disk_checkpoints, "disk_checkpoints")
         self.directory = directory
+        self.ram_device = ram_device
         self.max_ram_bytes = None if max_ram_bytes is None else _integer(max_ram_bytes, "max_ram_bytes")
         leaves, self._structure = jax.tree.flatten(template)
         if any(getattr(leaf, "weak_type", False) for leaf in leaves):
@@ -247,6 +252,8 @@ class CheckpointStore:
         self._ram_bytes = self._disk_bytes = 0
         self._counts = dict(ram=0, disk=0)
         self.statistics = dict(
+            ram_storage_device="host" if ram_device is None else str(ram_device),
+            ram_storage_platform="host" if ram_device is None else ram_device.platform,
             ram_saves=0,
             disk_saves=0,
             ram_restores=0,
@@ -296,7 +303,10 @@ class CheckpointStore:
                 raise ValueError("RAM checkpoint budget exceeded")
             if self.max_ram_bytes is not None and self._ram_bytes + self.state_bytes > self.max_ram_bytes:
                 raise ValueError("RAM checkpoint byte budget exceeded")
-            data = [np.array(leaf, copy=True) for leaf in jax.device_get(leaves)]
+            if self.ram_device is None:
+                data = [np.array(leaf, copy=True) for leaf in jax.device_get(leaves)]
+            else:
+                data = [jax.device_put(leaf, device=self.ram_device, may_alias=False) for leaf in leaves]
             size = sum(leaf.nbytes for leaf in data)
             self._ram_bytes += size
         elif storage == "disk":
@@ -328,7 +338,7 @@ class CheckpointStore:
             self.statistics[f"peak_{tier}_bytes"] = max(self.statistics[f"peak_{tier}_bytes"], size)
 
     def restore(self, index):
-        """Materialize a saved carry on the current JAX device."""
+        """Restore device copies directly and transfer host/disk copies to JAX."""
         import jax
         import numpy as np
 
@@ -361,7 +371,7 @@ class CheckpointStore:
 
 
 class CheckpointedIntegrator:
-    """First-order reverse integration with host checkpoint replay.
+    """First-order reverse integration with host scheduling and checkpoint replay.
 
     Jitted steps and one-step VJPs run on device. Host scheduling and I/O prevent
     JAX transformations of ``value_and_grad``. MPI ranks use the same schedule and
@@ -369,19 +379,24 @@ class CheckpointedIntegrator:
     ``terminal_objective(final)`` returns the final loss. ``record_objective(records)``
     contributes a loss per forward step with a singleton step axis. Both may accept
     ``parameters`` for direct dependence on setting overrides.
+    ``reverse_compiler_options`` applies JAX compilation options only to the
+    one-step reverse executable. Forward and terminal compilation are unchanged.
     """
 
-    def __init__(self, prepared, *, terminal_objective=None, record_objective=None):
+    def __init__(self, prepared, *, terminal_objective=None, record_objective=None, reverse_compiler_options=None):
         import jax
         import jax.numpy as jnp
         from veros import runtime_state, runtime_settings
 
         self._comm = runtime_settings.mpi_comm if runtime_state.proc_num > 1 else None
         self._ranks = runtime_state.proc_num
+        self.reverse_compiler_options = None if reverse_compiler_options is None else dict(reverse_compiler_options)
         if self._comm is not None:
-            objectives = self._comm.allgather((terminal_objective is not None, record_objective is not None))
+            objectives = self._comm.allgather(
+                (terminal_objective is not None, record_objective is not None, self.reverse_compiler_options)
+            )
             if any(item != objectives[0] for item in objectives):
-                raise ValueError("MPI ranks must agree on objective interfaces")
+                raise ValueError("MPI ranks must agree on objective interfaces and reverse compiler options")
         if terminal_objective is None and record_objective is None:
             raise ValueError("Provide a terminal_objective or record_objective")
         self.prepared = prepared
@@ -419,7 +434,10 @@ class CheckpointedIntegrator:
                 return jnp.asarray(0.0)
 
         self._forward = jax.jit(step)
-        self._reverse = jax.jit(reverse)
+        if self.reverse_compiler_options is None:
+            self._reverse = jax.jit(reverse)
+        else:
+            self._reverse = jax.jit(reverse, compiler_options=self.reverse_compiler_options)
         terminal = bind_objective(terminal_objective)
         self._terminal = jax.jit(
             jax.value_and_grad(lambda c, p: terminal(c, p) / self._ranks, argnums=(0, 1), allow_int=True)
@@ -479,6 +497,7 @@ class CheckpointedIntegrator:
         parameters=None,
         step_inputs=None,
         input_storage="ram",
+        checkpoint_device=None,
         max_checkpoint_ram_bytes=None,
         max_input_ram_bytes=None,
         shared_parameters=None,
@@ -492,6 +511,8 @@ class CheckpointedIntegrator:
         and Booleans. ``parameter_gradient`` contains setting-override derivatives.
         The prepared integrator's supported inputs and fixed configuration apply.
         ``step_inputs`` is read once and saved in ``input_storage`` for replay.
+        ``checkpoint_device`` places state RAM checkpoints on the specified JAX
+        compute device. Stored forcing inputs retain their own storage policy.
         ``observer(index, carry)`` runs once per original forward step.
         MPI parameters are shared unless ``shared_parameters=()`` selects rank-local
         parameters. ``shared_variables`` names replicated initial controls whose
@@ -548,6 +569,7 @@ class CheckpointedIntegrator:
                 tuple(shared_parameters),
                 tuple(shared_variables),
                 input_storage,
+                None if checkpoint_device is None else checkpoint_device.platform,
                 step_inputs is not None,
                 repr([(name, np.asarray(parameters[name]).tolist()) for name in shared_parameters]),
                 repr(getattr(self.prepared, "_configuration", None)),
@@ -604,6 +626,7 @@ class CheckpointedIntegrator:
         current, final, adjoint = initial, None, None
         parameter_gradient = jax.tree.map(jnp.zeros_like, parameters)
         value = jnp.asarray(0.0)
+        store_options = {} if checkpoint_device is None else {"ram_device": checkpoint_device}
         with ExitStack() as stack:
             store = self._collective(
                 lambda: stack.enter_context(
@@ -613,6 +636,7 @@ class CheckpointedIntegrator:
                         disk_checkpoints=getattr(schedule, "disk_checkpoints", None),
                         directory=directory,
                         max_ram_bytes=max_checkpoint_ram_bytes,
+                        **store_options,
                     )
                 )
             )
@@ -720,6 +744,7 @@ class CheckpointedIntegrator:
                 parameter_bytes=sum(leaf.size * leaf.dtype.itemsize for leaf in jax.tree.leaves(parameters)),
                 forward_signatures=self._forward._cache_size(),
                 reverse_signatures=self._reverse._cache_size(),
+                reverse_compiler_options=self.reverse_compiler_options,
                 ranks=self._ranks,
                 input_peak_ram_bytes=input_store.statistics["peak_ram_bytes"],
                 input_peak_disk_bytes=input_store.statistics["peak_disk_bytes"],

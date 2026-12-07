@@ -147,6 +147,16 @@ do not reconnect derivatives to the computation that produced the file.
 Changing restart paths, the identifier, or description does not require
 repreparation.
 
+New restart files record the vertical layer widths. Set up the matching
+vertical grid before reading the file. Older files without this metadata
+rely on the setup to supply the matching widths.
+
+An observation taken immediately after a restart read may depend on derived
+fields that the restart file omits. For example, meridional heat transport in
+the research examples uses the Gent--McWilliams streamfunction ``B1_gm``.
+Save the observation or its derived inputs if you need that value at the
+restart time.
+
 Dynamic physical parameters
 ---------------------------
 
@@ -408,7 +418,9 @@ below the surface. Land depths must be zero. The lower bound preserves at least
 completely. Invalid depths set failure code 4 and freeze the trajectory.
 Geometry persists through continuation, installation, restart output, and
 adjoint checkpoint replay.
-Restart reads require the same reference grid and wet-cell indices.
+Restart reads require the same reference grid and wet-cell indices. The
+partial-cell reader checks the wet-cell indices against the saved fractions
+before restoring state.
 
 By default, ``with_bathymetry`` preserves tracer concentrations, velocities,
 and tendency histories. Changing volume at fixed concentration changes total

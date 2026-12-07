@@ -91,7 +91,7 @@ def test_provided_spectrum_cannot_hide_an_unstable_mode():
 def test_nonfinite_native_pair_residual_is_unresolved():
     engine = response(np.diag([0.9, 0.8, 0.4, 0.2]), lambda operator, k: (np.array([0.9, 0.8]), np.eye(4)[:, :2]))
     original = engine.product
-    engine.product = lambda x, u, dx, du: (np.full(4, np.nan) if dx[1] else original(x, u, dx, du))
+    engine.product = lambda x, u, dx, du: np.full(4, np.nan) if dx[1] else original(x, u, dx, du)
     radius, error = engine.stability(np.zeros(4), np.zeros(4))
     assert radius == 0.9 and np.isinf(error)
 

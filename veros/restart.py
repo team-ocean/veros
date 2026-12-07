@@ -1,6 +1,8 @@
 import os
 import math
 
+import numpy as np
+
 from veros import logger, runtime_settings, runtime_state
 from veros.io_tools import hdf5 as h5tools
 from veros.signals import do_not_disturb
@@ -88,9 +90,20 @@ def read_restart(state):
     logger.info(f"Reading restart data from {restart_filename}")
 
     with h5tools.threaded_io(restart_filename, "r") as infile, state.variables.unlock():
+        reference_widths = infile.attrs.get("veros_reference_dzt")
+        if reference_widths is not None and not np.array_equal(reference_widths, np.asarray(state.variables.dzt)):
+            raise RuntimeError(f"Restart file {restart_filename} has different vertical layer widths")
+
         # core restart
         restart_vars = {var: meta for var, meta in state.var_meta.items() if meta.write_to_restart and meta.active}
         _, restart_data = read_from_h5(state.dimensions, restart_vars, infile, "core", settings.enable_cyclic_x)
+
+        if settings.enable_partial_cells and "hfacT" in restart_data:
+            interior = (slice(2, -2), slice(2, -2))
+            stored_wet = np.asarray(restart_data["hfacT"])[interior] > 0
+            active_wet = np.asarray(state.variables.maskT)[interior]
+            if not np.array_equal(stored_wet, active_wet):
+                raise RuntimeError(f"Restart file {restart_filename} has different wet-cell indices")
 
         for key in restart_vars.keys():
             try:
@@ -113,11 +126,9 @@ def read_restart(state):
             setattr(state.variables, key, var_data)
 
         if settings.enable_partial_cells:
-            from veros.core.geometry import bathymetry_geometry
-            from veros.core.operators import numpy as npx
+            from veros.core.geometry import geometry_from_fractions
 
-            depth = npx.sum(state.variables.hfacT * state.variables.dzt, axis=2)
-            state.variables.update(bathymetry_geometry(state, depth))
+            state.variables.update(geometry_from_fractions(state, state.variables.hfacT))
 
         # diagnostic restarts
         for diag_name, diagnostic in state.diagnostics.items():
@@ -172,6 +183,8 @@ def write_restart(state, force=False):
     logger.info(f"Writing restart file {restart_filename}")
 
     with h5tools.threaded_io(restart_filename, "w") as outfile:
+        outfile.attrs["veros_reference_dzt"] = np.asarray(vs.dzt)
+
         # core restart
         vs = state.variables
         restart_vars = {var: meta for var, meta in state.var_meta.items() if meta.write_to_restart and meta.active}

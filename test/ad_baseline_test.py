@@ -1,4 +1,4 @@
-"""Profiling reports preserve numerical failures and resource stops."""
+"""M0 evidence must preserve scientific failures and distinguish resource stops."""
 
 import json
 import sys
@@ -6,8 +6,9 @@ import sys
 import numpy as np
 import pytest
 
-from benchmarks.ad_demos.baseline import guarded
+from benchmarks.ad_demos.baseline import checklist, guarded
 from benchmarks.ad_demos.common import descend
+from benchmarks.ad_demos.matrix import CASES
 from benchmarks.ad_demos.provenance import collect, file_hash
 
 
@@ -47,6 +48,43 @@ def test_optimizer_diagnostics_preserve_the_update_and_detect_stopping():
     descend(lambda z: jnp.sum((z - 0.0002) ** 2), point, diagnostics=diagnostics)
     assert diagnostics["stopping"] == "backtracking_exhausted"
     assert diagnostics["gradient_norm"] > diagnostics["gradient_tolerance"]
+
+
+@pytest.mark.parametrize("grid_api_available", (False, True))
+def test_checklist_covers_missing_apis_and_hidden_physics_without_changing_failures(monkeypatch, grid_api_available):
+    from veros.integration import PreparedIntegrator
+
+    if not grid_api_available:
+        monkeypatch.setattr(PreparedIntegrator, "with_vertical_grid", None)
+    results = [
+        dict(demo=name, status="smoke_failed", checks=[dict(name="scientific failure", passed=False)]) for name in CASES
+    ]
+    rows = checklist(results)
+    assert {row["case"] for row in rows} == set(CASES)
+    assert all(row["failed_checks"] == ["scientific failure"] for row in rows)
+    geometry = next(row for row in rows if row["case"] == "geometry_seasonal")
+    assert ("with_vertical_grid" not in geometry["missing_capabilities"]) == grid_api_available
+    assert len(geometry["hidden_blockers"]) == 3
+    assert checklist([])[0]["status"] == "unmeasured"
+
+
+def test_checklist_cli_matches_metadata_by_case_name(monkeypatch, tmp_path):
+    from benchmarks.ad_demos import baseline
+
+    results = [
+        dict(demo="estimation_trajectory", status="smoke_failed", metrics=dict(optimizer="estimation")),
+        dict(demo="sensitivity_local", status="smoke_passed", metrics=dict(optimizer="sensitivity")),
+    ]
+    (tmp_path / "smoke").mkdir()
+    (tmp_path / "smoke/summary.json").write_text(json.dumps(dict(results=results)))
+    monkeypatch.setattr(baseline, "configure", lambda: None)
+    monkeypatch.setattr(baseline, "geometry_settings", lambda setup, physics: dict(setup=setup, physics=physics))
+    monkeypatch.setattr(sys, "argv", ["baseline", "--lane", "checklist", "--output", str(tmp_path)])
+    assert baseline.main() == 1
+    rows = {row["case"]: row for row in json.loads((tmp_path / "dependency-checklist.json").read_text())["cases"]}
+    assert rows["estimation_trajectory"]["optimizer"] == "estimation"
+    assert rows["sensitivity_local"]["optimizer"] == "sensitivity"
+    assert rows["calibration_local"]["optimizer"] is None
 
 
 def test_guard_preserves_incremental_failures_on_timeout(tmp_path):

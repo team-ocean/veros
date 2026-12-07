@@ -105,7 +105,53 @@ def remap_connected_inventories(values, old_thickness, new_thickness, area):
     return result * (new_thickness > 0).reshape(new_thickness.shape + extra)
 
 
-def remap_carry(prepared, original, updated, *, stretch=False, redistribute=False, forcing=None):
+def _remap_opening_inventories(values, old_thickness, new_thickness, area, component_labels):
+    """Pool inventories within each target component during wet expansion.
+
+    Every old wet column must remain wet and every new component must contain
+    prior water. Labels include two halo cells and use a nonnegative land label.
+    Trailing axes, including timestep histories, are independent inventories.
+    """
+    import jax
+    import jax.numpy as jnp
+
+    if component_labels.shape != area.shape:
+        raise ValueError("Component labels must match the horizontal area shape")
+    labels = component_labels[2:-2, 2:-2].reshape(-1)
+    count = labels.size + 1
+    extra = (1,) * (values.ndim - 3)
+    old_volume = area[2:-2, 2:-2, None] * old_thickness[2:-2, 2:-2]
+    new_volume = area[2:-2, 2:-2, None] * new_thickness[2:-2, 2:-2]
+    old_wet = jnp.sum(old_thickness, axis=2) > 0
+
+    def total(field):
+        columns = jnp.sum(field, axis=2)
+        return jax.ops.segment_sum(columns.reshape((labels.size,) + columns.shape[2:]), labels, count)
+
+    retained_volume = total(jnp.where(old_wet[2:-2, 2:-2, None], new_volume, 0))
+    target_volume = total(new_volume)
+    inventory = total(values[2:-2, 2:-2] * old_volume.reshape(old_volume.shape + extra))
+    denominator = jnp.where(retained_volume > 0, retained_volume, 1)
+    mean = inventory / denominator.reshape(denominator.shape + extra)
+    fraction = retained_volume / jnp.where(target_volume > 0, target_volume, 1)
+    mean = mean[component_labels]
+    fraction = fraction[component_labels]
+    mapped = remap_column_inventories(values, old_thickness, new_thickness, axis=2)
+    unchanged = jnp.all(old_thickness == new_thickness, axis=2)
+    mapped = jnp.where(unchanged.reshape(unchanged.shape + (1,) * (values.ndim - 2)), values, mapped)
+    field = jnp.where(
+        old_wet.reshape(old_wet.shape + (1,) * (values.ndim - 2)),
+        mapped,
+        mean.reshape(mean.shape[:2] + (1,) + mean.shape[2:]),
+    )
+    return (
+        field
+        * fraction.reshape(fraction.shape + (1,) * (values.ndim - 2))
+        * (new_thickness > 0).reshape(new_thickness.shape + extra)
+    )
+
+
+def remap_carry(prepared, original, updated, *, stretch=False, redistribute=False, component_labels=None, forcing=None):
     """Remap prognostic cell averages and rebuild dependent diagnostic fields."""
     import jax.numpy as jnp
     from .core.numerics import calc_initial_conditions_kernel
@@ -117,7 +163,15 @@ def remap_carry(prepared, original, updated, *, stretch=False, redistribute=Fals
     settings, vs = prepared._template.settings, original.variables
     if settings.enable_idemix:
         raise ValueError("Vertical-grid remapping of IDEMIX energy is not implemented")
+    if component_labels is not None and not redistribute:
+        raise ValueError("Component pooling requires wet expansion redistribution")
     remap = remap_column_inventories if stretch else remap_cell_averages
+
+    def redistribute_field(*args):
+        if component_labels is None:
+            return remap_connected_inventories(*args)
+        return _remap_opening_inventories(*args, component_labels)
+
     fields = {}
     for name, grid in (
         ("temp", "T"),
@@ -135,7 +189,7 @@ def remap_carry(prepared, original, updated, *, stretch=False, redistribute=Fals
         old_fraction = getattr(vs, "hfac" + grid) if settings.enable_partial_cells else getattr(vs, "mask" + grid)
         new_fraction = getattr(updated.variables, "hfac" + grid) if settings.enable_partial_cells else old_fraction
         if redistribute:
-            field = remap_connected_inventories(
+            field = redistribute_field(
                 getattr(vs, name),
                 vs.dzt * old_fraction,
                 updated.variables.dzt * new_fraction,
@@ -158,7 +212,7 @@ def remap_carry(prepared, original, updated, *, stretch=False, redistribute=Fals
                 new_vs = updated.variables
                 new = jnp.broadcast_to(new_vs.dzw, new_vs.maskW.shape).at[..., -1].multiply(0.5) * new_vs.maskW
             if redistribute:
-                field = remap_connected_inventories(getattr(vs, name), old, new, vs.area_t)
+                field = redistribute_field(getattr(vs, name), old, new, vs.area_t)
             else:
                 # Moving levels can change the covered W depth at a fixed bed.
                 field = remap_column_inventories(getattr(vs, name), old, new, axis=2)

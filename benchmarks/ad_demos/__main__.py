@@ -118,6 +118,13 @@ def main():
     parser.add_argument("--tke-policy", choices=("default", "positive_diffusion"))
     parser.add_argument("--ram-checkpoints", type=int, default=4)
     parser.add_argument("--disk-checkpoints", type=int, default=0)
+    parser.add_argument("--checkpoint-storage", choices=("host", "device"))
+    parser.add_argument(
+        "--reverse-backend-optimization-level",
+        type=int,
+        choices=(0,),
+        help="apply backend optimization level zero only to checkpoint reverse executables",
+    )
     parser.add_argument("--device", choices=("cpu", "gpu"), default="cpu")
     parser.add_argument("--steps", type=int)
     parser.add_argument("--spinup-steps", type=int, default=0)
@@ -151,9 +158,17 @@ def main():
     }
     if args.tke_policy is not None:
         config["tke_policy"] = args.tke_policy
+    if args.reverse_backend_optimization_level is not None:
+        config["reverse_backend_optimization_level"] = args.reverse_backend_optimization_level
+    if args.checkpoint_storage is not None:
+        config["checkpoint_storage"] = args.checkpoint_storage
     if args.worker:
         if args.demo in ("all", "matrix"):
             parser.error("a worker requires one demo")
+        if (args.reverse_backend_optimization_level is not None or args.checkpoint_storage is not None) and (
+            args.demo not in CASES or CASES[args.demo].response not in ("local", "trajectory")
+        ):
+            parser.error("checkpoint execution options require finite-response matrix cases")
         worker(args.demo, config, args.output)
         return 0
     args.output.mkdir(parents=True, exist_ok=True)
@@ -168,6 +183,10 @@ def main():
         )
         if not names:
             parser.error("no matrix demos match this selection")
+    if (args.reverse_backend_optimization_level is not None or args.checkpoint_storage is not None) and any(
+        name not in CASES or CASES[name].response not in ("local", "trajectory") for name in names
+    ):
+        parser.error("checkpoint execution options require finite-response matrix cases")
     results = []
     for name in names:
         result_path, log_path = args.output / f"{name}.json", args.output / f"{name}.log"
@@ -188,7 +207,7 @@ def main():
         environment = dict(os.environ, VEROS_BACKEND="jax", VEROS_DEVICE=args.device)
         environment.setdefault("OMP_NUM_THREADS", "1")
         environment.setdefault("OPENBLAS_NUM_THREADS", "1")
-        environment["JAX_PLATFORMS"] = "cpu" if args.device == "cpu" else "cuda"
+        environment["JAX_PLATFORMS"] = "cpu" if args.device == "cpu" else "cuda,cpu"
         print(f"Running {name} ({args.mode}, {args.setup})", flush=True)
         with log_path.open("w") as log:
             try:

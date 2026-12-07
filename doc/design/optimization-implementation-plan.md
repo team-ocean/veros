@@ -1,349 +1,471 @@
-# Implementation plan for the 35 optimization demos
+# Implementation and research plan for differentiable ocean experiments
 
-This plan implements the seven systems in
-[Features required for the optimization demos](optimization-capabilities.md).
-The [capability matrix](../../benchmarks/ad_demos/MATRIX.md) supplies the
-scientific acceptance programs. The
-[AMOC resilience proposal](amoc-resilience-research.md) is a subsequent integration
-study.
+The [35-cell matrix](../../benchmarks/ad_demos/MATRIX.md) organizes seven
+scientific tasks across five response regimes. Its programs supply reproducible
+experiments with fixed criteria. This plan develops the seven numerical systems
+in [optimization capabilities](optimization-capabilities.md) and selects further
+experiments according to the scientific conclusions they can establish.
 
-Systems 1 and 2 already have implemented numerical foundations and
-[CPU, GPU, and MPI verification](compiled-compatibility-validation.md). Their
-remaining work is targeted physics validation, integration with the scientific
-drivers, and measurement at the requested horizons. Systems 3–7 contain the
-main new scientific tooling and numerical extensions.
+The [completion gates](optimization-completion-gates.md) are the authoritative
+status summary, including supported scopes, unresolved checks, and links to
+primary reports. The [assessment](optimization-assessment.md) explains feasibility
+and cost findings. The [continuation record](optimization-continuation.md) retains
+investigation history. The two [paper drafts](../paper/evidence-notes.md) distinguish
+the proposed framework from completed experiments and future scientific questions.
+The [evaluation protocol](../paper/differentiable-ocean.md#5-a-proposed-evaluation-protocol-for-matrix-experiments)
+defines the experiment specifications and reporting distinctions used here.
 
-Execution retains one compiled numerical timestep with host orchestration and
-checkpoint replay. Block compilation is outside the implementation milestones.
-Reconsider it for a substantial, repeatable end-to-end performance gain well
-beyond a few percent, or a material UX improvement such as simpler long-horizon
-differentiation or less manual memory management. Demonstrate the user workflow
-benefit and assess whether it requires block compilation. Account for compilation,
-memory, and implementation complexity in either case.
+The recorded baseline contains 18 all-checks-passing cells, 11 completed scientific
+target misses, three cases with unresolved verification, and three incomplete
+global geometry cases. These combine historical configurations and source
+versions. Stable basin equilibria and periodic statistics have narrower scope
+than global adjustment or chaotic response. An API shared across these studies
+does not transfer their scientific validation.
 
 ## Completion criteria
 
-Completion requires all 35 cases to run through their numerical, optimization,
-and independent-validation stages on their declared configurations. It also
-requires evidence that the response and derivative estimators are appropriate
-for those configurations. A missing API, execution error, or an unvalidated
-derivative is an implementation limitation.
+There are two deliverables with different completion criteria.
 
-Scientific checks remain ordinary failures. Unidentifiability, infeasibility,
-branch dependence, and insufficient closure expressiveness can be defensible
-outcomes, provided they are investigated and supported by evidence. Preserve
-the existing checks and report these diagnoses alongside them. A solver's failure
-to find a solution alone does not establish infeasibility or nonidentifiability.
+**Capability baseline.** Publish a reproducible support record for every matrix
+cell, including completed outcomes and unsupported configurations. Every claimed
+capability must have verified response and derivative calculations, the applicable
+solver and independent-validation evidence, and measured resource requirements.
+Blocked stages remain incomplete. Publication of this baseline does not complete
+the unsupported capabilities or imply that all original programs pass.
 
-Use identifiable inverse problems, feasible constrained problems, and understood
-response systems as positive controls in supporting tests. Keep the scientific
-demos and their independent references as separate acceptance gates.
+**Research investigations.** Global adjustment, chaotic statistical response,
+turbulence-policy adoption, and passage design each require a specified question,
+prerequisites, a bounded experiment, and a decision to continue, reformulate, or
+defer. A report may conclude that the evidence remains unresolved at its budget.
+That closes the investigation at that budget without establishing physical
+nonexistence or implementing the missing capability.
+
+Support is indexed by task, response, configuration, physics policy, control and
+observation families, horizon, and source/runtime versions. Record physical
+admissibility, response/derivative verification, solve convergence, scientific
+outcome, and cost separately. `physics=default` alone is insufficient when a
+neutral-slope or TKE option changes the numerical model.
+
+The original global acceptance lane retains its configuration requirements,
+checks, and tolerances. Basin studies establish scoped support and do not promote
+that lane. Scientific target misses remain ordinary failed checks. Distinguish
+a target missed by evaluated candidates from a target excluded by a verified
+bound. A search failure alone proves neither infeasibility nor nonidentifiability.
+First-order stationarity alone proves no minimum.
+
+Use positive controls for identifiable recovery, feasible constraints, and
+understood responses. New physics, diagnostics, configurations, targets, or
+tolerances require an explicitly versioned experiment specification and separate
+results. Preserve the original evidence and case identities.
 
 ## Execution order and dependencies
 
-| Milestone | Work | Dependencies | Evidence required to advance |
-| --- | --- | --- | --- |
-| M0 | Record baseline, resource costs, and failure mechanisms | Existing suite | Reproducible results and explicit blockers for every cell |
-| M1 | Connect existing checkpoint adjoints to demos (2), build finite inverse tools (3), and apply established physics findings where they limit a case (1) | M0 | Validated finite responses at requested horizons and diagnosed outcomes for the ten executing cells |
-| M2 | Equilibrium and seasonal responses (4); closure hook and reference pipeline (5) | Relevant M1 numerical and execution gates | Adjusted responses and closure studies validated on suitable physical configurations |
-| M3 | Geometry, conservative remapping, and compatible partial-cell physics (6) | Relevant M1 gates; reference projection from 5 | Local/trajectory geometry validated, then combined with adjusted responses |
-| M4 | Statistical response in stable and chaotic configurations (7) | Relevant M1 execution gates; M2 for stable adjusted responses | Independent statistical and derivative convergence evidence |
-| M5 | Integrate all combinations and establish scientific configurations | Applicable gates from 1–7 | Every cell reaches its independent validation stage; results and limitations documented |
+The milestone labels retain the scope of the recorded work. Further execution
+follows prerequisites and scientific value rather than requiring every matrix
+combination before a new study can begin.
 
-Start the forward reference-data work in 5 and the estimator feasibility study
-in 7 during M1. The milestone order governs integration and acceptance. Those
-investigations need not wait for all preceding work. Size later work using M0
-profiling and the statistical feasibility results. Geometry physics and chaotic
-response are substantial workstreams with uncertain effort.
+| Milestone | Delivered scope or next commitment | Dependency and decision gate |
+| --- | --- | --- |
+| M0 | Baseline, costs, and failure mechanisms recorded | Maintain provenance and case coverage as evidence changes |
+| M1 | Finite-response adapters, checkpoint products, inference tools, and global finite studies delivered within recorded scopes | Resolve the native adjoint discrepancy and annual finite-update limitation. Decide the physical scope of ten-year continuation before dependent optimization. |
+| M2 | Fourteen recorded equilibrium/seasonal programs complete on their declared configurations, seven with scientific failures | Retain the basin support baseline. Global adjustment is a separate feasibility investigation in workstream 4. |
+| M3 | Conservative geometry foundations, local global-grid design, and adjusted reference fixtures delivered | First verify the native trajectory reverse, then select separate grid-accuracy and physically realizable passage experiments in workstream 6. |
+| M4a | Periodic invariant-response baseline delivered outside geometry, including completed target misses | Retain independent forward and fitted-branch evidence. Extend only for a selected study. |
+| M4b | Chaotic-ocean response is a conditional research commitment | Establish credible stationary sampling and a resolvable response signal, then compare full-response estimators and cost |
+| M5 | Support synthesis and scientific review proceed now | Publish each supported composition and limitation. Update as individual gates clear. |
 
-## M0: Establish the baseline
+The native counterexample now has an explicit reverse-only compilation workaround,
+a regression and native window/objective validation. Its exact compiler mechanism
+and broader callers retain their scope limits. The noisy annual pilot reaches
+full tangent/adjoint and replay agreement on a separate prescribed-mixing model,
+but is deferred at its finite-scale/Taylor admission gate. The separate fixed-domain
+grid study stopped at failed ordinary-difference admission at its original scales. The matched passage
+passes native derivatives and useful finite changes but fails spatial refinement.
+These bounded commitments are synthesized in the completion gates. A separate
+shared-face pressure candidate passes rest and native/finite response checks,
+but the passage retains failed horizontal refinement. The annual investigation
+resolves frozen-step curvature while retaining its full-response Taylor floor.
+The goal ledger tracks their next discriminating numerical and physical studies,
+the unresolved grid response and native energy coupling. Global adjusted geometry
+and chaotic optimization retain their own forward-response gates. New inference
+needs a resolved ordinary-response error floor or an independently justified
+numerical error model before another fit.
 
-- Reuse existing verification and smoke evidence. Rerun cases when implementation,
-  configuration, or reference changes require it. Retain versions, hardware,
-  configuration, assets, seeds, checks, memory, and wall time in persistent
-  artifacts. Keep expensive global runs in the opt-in lane.
-- Establish global finite-window baselines for representative objectives and
-  controls. Measure increasing horizons and preparation lengths.
-- Diagnose the six currently executing but failing cases. Distinguish optimizer
-  stopping, poorly scaled objectives, weak observations, control restrictions,
-  and model-response failures.
-- Record the additional blockers hidden behind missing-API gates, especially
-  incompatible partial-cell physics and absent adjusted-state convergence.
-- Preserve scientific criteria when reorganizing demo adapters. Add solver
-  convergence and diagnostic metadata without interpreting a numerical failure
-  as a scientific conclusion.
+The separate native finite-bank prerequisite now verifies strict-branch products
+and homogeneous common-hour temporal convergence. Its original one-hour step
+misallocates mixing despite closed energy, so physical adoption remains gated.
+Grid-response localization first fails Southern profiles on day15, with all
+original endpoint fields/products replayed. Its candidate mechanisms require
+independent attribution. These results advance prerequisites while preserving
+all original acceptance criteria and failures in the canonical gates.
 
-Deliver a baseline report and a dependency checklist indexed by matrix case.
+### Experiment admission and stopping rules
+
+Before an expensive run, record:
+
+1. The scientific or numerical hypothesis, its competing explanation, and the
+   result that would change the next decision. Consult the triage audit's
+   `long_response.experiment_history` and other relevant full-horizon evidence.
+   State why that evidence does not already decide the proposed experiment.
+2. Exact sources, runtime, physics, preparation, controls, response, diagnostic,
+   reference alignment, numerical criteria, and independent validation. Frozen
+   preparation and differentiated adjustment are different response definitions.
+3. Maximum model/product calls, wall time, host/device memory, and required
+   sampling precision, using measured costs. Stage admission should account for
+   live states, executables, compilation, and the shared-memory reserve.
+4. A stop on failed prerequisites or exhausted budget, followed by a decision
+   to continue, reformulate, or defer. A larger budget needs a reason tied to
+   the observed mechanism. A short-window improvement cannot supersede an
+   unchanged failed full-horizon experiment.
+
+Reuse compatible saved states and evaluations before new integrations. Verify
+source, input, operator, reference, and runtime compatibility, recomputing the
+current residual and observations where required. Independent changed-start or
+withheld calculations must remain independent. A saved `running` or waiting
+report is not evidence of a live process.
+
+### Numerical accuracy and useful finite changes
+
+Verify the exact response and objective used in the scientific conclusion with
+primal replay, JVP/VJP contractions, independent forward perturbations at multiple
+resolved scales, and deterministic Taylor checks where applicable. Retain every
+failed scale and the original tolerance. Extra scales must be explicitly
+configured. Their success does not promote another configuration or horizon.
+
+Also measure the range over which a derivative predicts useful finite changes.
+Compare predicted and achieved changes at proposed optimizer steps and at the
+stated uncertainty scale. Agreement only at extremely small perturbations can
+verify a local derivative while leaving its usefulness for the study unresolved.
+Use admissibility checks and ordinary trial evaluations before repeated fits.
+
+For new specifications, allocate numerical errors relative to the physical
+effect and inference decision. State residuals, sensitivity residuals,
+observational errors, and scientific targets need separate budgets. For an
+adjustment residual R, state error is locally governed by the inverse of R_x
+acting on the residual, so a small residual alone cannot certify observations
+or sensitivities. Estimate or bound their errors and check tighter solves.
+Historical criteria remain unchanged. A revised tolerance needs its own
+justification and experiment record.
+
+## M0: Maintain the evidence baseline
+
+The [M0 report](optimization-baseline.md) is a completed historical baseline.
+Maintain case-indexed dependencies and the canonical support summary rather than
+repeating its smoke traversal. Archive configuration, assets, seeds, versions,
+checks, memory, and wall time. Refresh numerical evidence when a relevant source,
+configuration, or reference changes, targeting the affected dependency paths.
+Keep expensive global acceptance opt-in and separate from fast numerical tests.
 
 ## 1. Reliable derivatives through the intended physics
 
-The differentiation mechanisms and short-trajectory checks already exist,
-including full-physics, runtime-parameter, and replay verification. The relevant
-neutral-mixing investigations have also established reproducible causes and
-candidate policies:
+### Native reverse correctness
 
-- [Unstable interior columns](tke-gradient-investigation.md) expose a nearly
-  singular slope denominator and tangent/adjoint disagreement. The measured
-  states do not support near-zero TKE as the cause. An experimental zero-slope
-  policy restores the tested derivative agreement.
-- [Surface quadrature](neutral-parity-investigation.md) uses a zero vertical
-  gradient even above stably stratified interior faces. One-ULP horizontal tracer
-  differences can switch the taper. A surface-only zero-slope control restores
-  the tested coefficient parity.
+The [reverse-interface audit](../../benchmarks/results/optimization-continuation/geometry-reverse-interfaces-verification.json)
+retains a one-step failure with ordinary differences supporting JVP over the
+full-state adjoint. Full-state visible-primal and scalar-objective reverses
+reproduce the failing gradient, while restricted salinity differentiation agrees
+on the tested rays. A newer
+[execution reconstruction](../../benchmarks/results/optimization-continuation/geometry-backend-execution-verification.json)
+also finds agreeing salinity when full-input gradient outputs are projected.
+Disabling backend optimization preserves all measured primals and tangents and
+passes the full-state contraction and all 21 saved active-field rays. The
+[composition reconstruction](../../benchmarks/results/optimization-continuation/geometry-backend-composition-verification.json)
+also verifies the three original native checkpoint windows and zero-control
+thirty-day inverse transpose. Saved boundary primals and tangents remain bitwise
+unchanged. A [native regression and public API acceptance](../../benchmarks/results/optimization-continuation/device-checkpoint-api-acceptance.json)
+now establish an optional reverse-only compilation workaround, including device
+state checkpoints. All 93 targeted tests pass. The complete thirty-day public
+composition matches the validated host gradient bitwise. No unique compiler
+transformation or complete geometry remedy is established. Preserve the explicit
+option and validate each new scientific composition before dependent optimization.
+The [history-input verification](../../benchmarks/results/optimization-continuation/geometry-history-probe-verification.json)
+adds independent ordinary differences and a linear Adams–Bashforth boundary
+reconstruction. Use those saved inputs and endpoint differences when isolating
+the later thermodynamic reverse; do not repeat the now-discriminated history
+sweep without a changed numerical hypothesis.
 
-The unresolved work is the intended mixing-policy decision and scientific
-validation of any adopted change. These two controls have different scopes.
-Retain the documented configuration/horizon limits while the default policy
-remains unchanged.
+1. Reuse the fixed state, seed, physical-control ray, and single-entry salinity
+   counterexample. Compare differentiated input sets and execution boundaries
+   while preserving the native primal and tangent. Use the latest primary
+   reports linked from the completion gates before proposing another probe.
+2. Reduce the controlled distinction to an actionable cause. Add a regression
+   for the failing composition and implement a remedy only with supporting
+   evidence. A passing restricted-input reverse is a diagnostic, not a general
+   replacement for the required full-state pullback.
+3. Map affected callers and configurations. Repeat relevant native one-step,
+   checkpoint-window, and complete-objective checks before resuming dependent
+   optimization. Preserve historical successes with their scope rather than
+   either invalidating or extending them without evidence.
 
-### Implementation slices
+### Physical-policy decision
 
-1. Use the existing probes, results, and policy controls. For an affected demo,
-   establish whether its limiting behavior matches one of the documented cases.
-2. Resolve the intended surface and unstable-interior mixing policies. If a
-   change is adopted, implement that specific policy with regression checks and
-   validate forward fields, tracer/energy budgets, and resolved circulation.
-3. Add investigation only for a new observed failure or evidence that the
-   established explanation does not apply. Reuse existing limiter, turbulence,
-   arithmetic, and solver verification elsewhere.
-4. Extend horizon validation to the control families and default/fixed physics
-   used by the matrix. Reuse verified CPU/GPU/MPI paths and repeat checks at the
-   requested scientific horizons.
+The [unstable-interior](tke-gradient-investigation.md) and
+[surface-stencil](neutral-parity-investigation.md) neutral investigations have
+different scopes. Their zero-slope options and the separate default-off
+positive-updated-TKE diffusion policy change the numerical model.
+
+The [bounded formulation decision](neutral-tke-formulation-decision.md) retains
+the named policies as research configurations and defers ten-year constrained
+optimization. The saved negative-energy deficit exceeds the positive energy
+under both tested TKE policies. A physical replacement must specify nonnegative
+TKE and its work source or coupled consuming-flux limit before another global
+preparation. Compare forward
+fields, energy terms, resolved circulation, and derivative behavior using saved
+states and matched runs. Small endpoint circulation changes and closed discrete
+budgets alone do not settle physical adoption or positivity. Decide whether to
+adopt a justified formulation, retain a restricted research configuration, or
+defer the affected ten-year study before further optimization.
 
 ### Acceptance gate
 
-Primal, tangent, adjoint, finite-difference, and finite-update results agree within
-declared numerical tolerances in their applicable regimes. Results survive
-checkpoint replay. Any altered discretization also passes forward-physics and
-budget checks. Report supported configurations and horizons explicitly.
-
-Primary locations are `veros/core/isoneutral`, `veros/core/operators.py`, the
-turbulence/advection kernels, and the pressure/TDMA solvers. Existing derivative
-tests and the gradient probe provide regression coverage. Add targeted cases
-where the audit exposes a gap.
+The selected model has explicit physical scope, and its exact scientific response
+passes the required derivative, replay, and finite-update checks. Extend validation
+to the actual control families, seasons, preparations, and horizons. Physical
+changes require their own forward validation as well as numerical regressions.
 
 ## 2. Affordable long integrations and derivatives
 
-Compiled timesteps, bounded RAM/disk checkpoint schedules, recorded forcing
-replay, accumulated objectives, parameter gradients, memory accounting, and MPI
-adjoints are implemented. The scientific demos currently differentiate
-PreparedIntegrator.advance directly instead of using the host checkpoint driver.
-Connecting those interfaces is the immediate remaining work.
+Host checkpoint adjoints, streamed/grouped tangents, explicit control Jacobians,
+recorded forcing replay, accumulated objectives, and bounded storage are delivered
+within their [verified scopes](compiled-compatibility-validation.md). Use these
+paths for new studies after their relevant correctness gates pass.
 
-### Implementation slices
+1. Choose products according to control and objective dimensions. Small control
+   families can use complete streamed Jacobians, while many-control scalar
+   objectives benefit from reverse products. Record which path is validated.
+2. Validate new closure, geometry, and implicit-response compositions at the
+   requested horizon. Auxiliary objectives do not certify a terminal objective.
+3. Measure full workflows, including preparation, compilation, replay, reference
+   construction, rejected trials, and validation. Separate resumed-stage costs
+   from whole-case costs and reserve memory beyond checkpoint slots.
 
-1. Adapt scalar scientific objectives to the existing host checkpoint gradient
-   interface. Pull initial-carry and runtime-parameter cotangents back through
-   the control transforms. Accumulate observation objectives through existing
-   numerical records where appropriate.
-2. Expose streamed tangent propagation and response JVP/VJP operations for
-   observation Jacobians and implicit solves. Preserve existing replay semantics
-   and validate the adapters against direct short-trajectory AD.
-3. Connect new closure and geometry inputs as those features are implemented.
-   Reuse the existing carried state, forcing records, and checkpoint storage.
-4. Benchmark the requested annual and ten-year windows and repeated ensembles
-   using the existing single-step execution. Keep per-step JIT as the baseline.
-   Consider blocks for a substantial, repeatable end-to-end performance gain
-   well beyond a few percent or a demonstrated material UX improvement. Compare
-   the user workflows as well as compilation and memory costs, and justify why
-   the benefit requires the additional execution machinery.
+One compiled timestep with host orchestration remains the execution baseline.
+Additional compilation machinery requires a substantial, repeatable end-to-end
+gain well beyond a few percent or a demonstrated material workflow benefit.
+Account for compilation, memory, and maintenance complexity and establish why
+the benefit needs the proposed machinery. Operator timings alone do not justify
+adoption. Execution speed does not resolve derivative conditioning.
 
 ### Acceptance gate
 
-Short direct AD and checkpoint-backed scientific objectives agree in values and
-derivatives. Memory follows the declared checkpoint/storage budget as horizons
-increase. Compiled timestep signatures are reused independently of total horizon.
-Reports expose wall time, replay cost, memory, and failure status. Run the
-minimum scientific windows for the finite-trajectory cells within documented
-resource budgets.
+The exact response has verified values and derivatives, bounded measured resource
+use, and reproducible replay. A performance change passes native correctness and
+repeated matched whole-workflow comparisons before adoption.
 
-Primary locations are `veros/integration.py`, `veros/checkpointing.py`, and the
-response adapters in `benchmarks/ad_demos`.
+## 3. Inference, constrained optimization, and uncertainty
 
-## 3. Inverse, constrained-optimization, and uncertainty tools
+Convergence-controlled inverse tools, constrained searches, covariance products,
+and observation-design helpers are delivered. Noiseless twins establish numerical
+recovery. Their numerical rank does not establish recovery at realistic noise.
 
-### Implementation slices
+The next scientific pilot asks how much compensating mixing and forcing changes
+can alter a withheld transport prediction while fitting observations within
+specified errors. Use an existing small global control family and a verified
+annual response. Fit profiles with declared noise, priors, and admissible physics.
+Reserve transport and a later forward window for independent evaluation. Verify
+the later window's forward calculation before interpreting it.
 
-1. Separate control transforms, whitened residuals, priors, observations, and
-   optimization from the numerical response provider. Keep this analysis layer
-   outside the timestep implementation.
-2. Add convergence-controlled least-squares solvers with scaling, matrix-free
-   JVP/VJP products, and appropriate preconditioning. Record stopping criteria
-   and multiple-start results before interpreting failed recovery.
-3. Add constrained optimization with explicit feasibility restoration, physical
-   budgets, admissible control domains, and stationarity/complementarity checks.
-4. Diagnose observable combinations relative to observation error and priors.
-   Distinguish numerical rank, weak information, and predictive uncertainty.
-5. Extend observation design with correlated errors and measurement costs.
-   Validate its local covariance prediction using nonlinear forward ensembles.
-   Add broader posterior exploration when local approximations fail.
+Keep control transforms, observations, priors, residuals, and solvers outside the
+numerical timestep. Extract a shared production analysis module only when these
+workflows establish a stable common interface.
+
+1. Specify errors, correlations, prior amplitudes, and the acceptable data-fit
+   region. Compare prior and observation-scaled sensitivities and report weak
+   combinations as well as numerical rank.
+2. Test recovery and prediction with noisy synthetic observations before real-data
+   inference. Add a controlled forcing or resolution mismatch as a separate
+   specification when testing robustness to model discrepancy.
+3. Explore alternative admissible fits and their withheld predictions. Extend
+   the existing small-amplitude covariance check with a small set of nonlinear
+   forward checks at the declared uncertainty scale.
+4. Broaden posterior or ensemble work if those checks expose consequential
+   nonlinearity, alternative solutions, or an inadequate local uncertainty model.
+   Estimate its sampling cost before committing.
+
+For constrained perturbations, distinguish feasible witnesses, solver stopping,
+stationarity, complementarity, and evidence for local optimality. The opt-in
+ten-year witness retains its failed stationarity check. Revisit that search only
+after the physics and derivative decisions justify its scientific interpretation.
+
+The local immediate-response restriction and the equilibrium/statistical
+all-candidate information bounds close unchanged searches for those targets.
+Preserve their failures. New controls, errors, priors, or observations define new
+experiments with their own predictions and bounds.
 
 ### Acceptance gate
 
-Positive controls demonstrate recovery and constrained optimality. The matrix
-inverse cases report converged solutions or an investigated limiting mechanism,
-with withheld-region and longer-response validation. Observation selection is
-checked against future transport, not parameter variance alone. Preserve the
-existing 90%/50% misfit, recovery, and transport checks while diagnosing failures.
-
-Primary locations are the analysis helpers and scientific drivers under
-`benchmarks/ad_demos`. A general production analysis module should be extracted
-only when these workflows demonstrate a shared stable interface.
+The pilot quantifies prediction ambiguity under stated data and physical
+constraints, with verified derivatives, meaningful finite-update checks, and
+independent forward predictions. Real observations and the
+[AMOC resilience study](amoc-resilience-research.md) depend on their relevant
+numerical and inference gates, not completion of unrelated closure, geometry,
+or chaotic-response work. Claims about recovery, branches, or coupled climate
+still require the additional experiments specified in that proposal.
 
 ## 4. Equilibrium and seasonal response
 
-### Implementation slices
+Implicit equilibrium and annual responses are delivered on the forced dissipative
+basin. Global adjustment has no accepted root, stable annual orbit, or verified
+implicit sensitivity in the remaining geometry studies.
 
-1. Define a scaled prognostic residual that includes multistep histories and
-   excludes clocks and prescribed controls. Specify conservation constraints,
-   gauges, phase conventions, and admissible tangent spaces.
-2. Implement the equilibrium forward solve with convergence and branch metadata.
-   Use matrix-free residual products and preconditioners.
-3. Implement implicit JVP/VJP solves, including direct parameter dependence of
-   observations. Check the sensitivity residual independently of the state
-   residual.
-4. Build the annual Poincare map using the long-integration operations. Solve for
-   a phase-consistent starting state, differentiate its adjustment, and return
-   the twelve observation phases.
-5. Estimate stability on the constrained prognostic space. Investigate changed
-   initial states, larger budgets, nearby controls, and alternate branches.
+Treat global adjustment as a feasibility investigation for a selected physical
+question. First establish repeatable forward maps and resolve the applicable
+physical-policy and derivative limitations. Use saved residuals and products to
+distinguish slow adjustment, inaccurate products, poor conditioning, and a
+possibly inappropriate attracting-root assumption. Failure to converge does
+not distinguish these explanations by itself.
 
-### Acceptance gate
+Compare a bounded change of preparation, continuation, or physically motivated
+preconditioning only when it tests an identified mechanism. Preserve multistep
+histories, full native residuals, inventory constraints, gauges, and phase.
+Estimate stability on the admissible prognostic space, including sensitivity
+and observation accuracy under tighter solves and changed starts.
 
-The `equilibrium_response` and `periodic_response` contracts satisfy the matrix's
-state, stability, sensitivity, and independence checks. Supporting manufactured
-systems establish numerical correctness. Ocean cases establish physical scope.
-If the intended configuration lacks a stable equilibrium or annual cycle,
-document that result and identify a physically justified configuration for the
-corresponding workflow. Do not substitute a climatological mean for a periodic
-orbit.
+### Decision gate
 
-Deliver equilibrium responses before seasonal responses. Use a shared
-matrix-free solve layer and keep adjustment drivers outside core timestep
-orchestration where possible.
+Proceed to implicit inference or geometry optimization only with an accepted
+state, stable selected branch, and independent derivative evidence. Otherwise
+report the tested configuration, method, budget, and remaining uncertainty, then
+continue with a justified new hypothesis, choose a physically motivated study
+configuration, or defer. A finite-window response can answer a different stated
+question. A climatological mean cannot substitute for a periodic orbit.
 
 ## 5. Trainable closures and independent references
 
-### Implementation slices
+The conservative hook and all five corrected reference programs are delivered
+on their declared basin configurations. The local bound excludes the requested
+tendency target in the shared positive-diffusivity family. Longer-response fits
+pass their tendency targets but fail the circulation-transfer target.
 
-1. Build the refined-model run and conservative projection pipeline. Define the
-   coarse-grid resolved tendency, unresolved correction, boundary contributions,
-   normalization, and reference provenance before fitting a law.
-2. Add the closure hook at the intended conservative tracer-flux calculation.
-   Specify which baseline process it replaces or augments. Support dynamic
-   weights, continuation, and checkpoint replay.
-3. Validate positivity, closure-only tracer budgets, and the relevant energy
-   exchange. Fit projected tendencies on one set of states and validate on
-   independent states and forcing conditions.
-4. Run the trained weights without refitting against refined-model circulation
-   targets. Add equilibrium, seasonal, and statistical transfer as their response
-   providers become available.
+Close unchanged fitting and reference-generation campaigns. A new closure study
+must first decide what missing transport physics or state information it tests.
+Use saved aligned tendencies and circulation errors to establish whether the
+proposed family can represent the correction and influence the target response.
+An enlarged network within an excluded flux family cannot remove that restriction.
 
-### Acceptance gate
+Test representability, relevant budgets and energetics, and a short embedded
+rollout before generating new refined adjusted climates. Preserve the independent
+reference domain, forcing, integration measure, projection, normalization,
+boundary terms, and withheld states. Specify the baseline process replaced or
+augmented, including how double counting is avoided.
 
-The `with_tracer_closure` and `reference_tracer_tendencies` contracts are exercised
-inside an ocean timestep. Independent data support both tendency and rollout
-checks. A closure family that cannot represent the reference correction remains
-a documented scientific failure. Broaden its physics only through an explicit
-modeling decision.
+### Decision gate
 
-Keep reference generation and datasets separate from the numerical hook. Reuse
-the conservative projection operators in geometry validation.
+A justified new family passes its numerical and physical checks before longer
+transfer experiments. Evaluate tendency accuracy, embedded stability, and
+withheld circulation separately. Preserve weights when testing transfer without
+refitting. Signed column fluxes fitting a dataset alone do not justify an adopted
+closure or demonstrate rollout skill.
 
 ## 6. Geometry and compatible partial-cell physics
 
-### Implementation slices
+Conservative remaps, moving levels, compatible partial-cell kernels, independent
+references, local global-grid design, and native adjusted fixtures are delivered
+within the scopes linked from the completion gates. Trajectory design awaits
+workstream 1. Global adjusted combinations also await workstreams 4 and 7.
 
-1. Define inventory and momentum remapping for vertical-level movement and
-   volume changes, including histories. Preserve existing fixed-concentration
-   bathymetry semantics unless a caller explicitly requests a different policy.
-2. Implement `with_vertical_grid`, rebuilding coordinates, metrics, density,
-   fractions, and pressure coefficients. Test conservative remapping and
-   operator derivatives before optimizing a grid.
-3. Extend partial-cell discretizations required by the actual demo settings in
-   small slices: tracer/neutral/skew fluxes, compatible friction, turbulence
-   energy equations, energy exchanges, and needed diagnostics. Retain guards
-   for configurations whose physics remains unsupported.
-4. Implement continuous channel design with fixed array shapes. Rebuild
-   connectivity-sensitive boundary conditions and gauges, handle shallow/dry
-   limits, and evaluate discrete realizations forward.
-5. Implement `grid_reference_error` using independent refined runs and
-   conservative projection. Combine grid-accuracy, bathymetric-exchange, and
-   realization validation with each response provider.
+Choose two separate experimental specifications:
 
-### Acceptance gate
+The [selected specifications and native passage pilot](geometry-study-specifications.md)
+now instantiate these lanes. The passage's geometry and ordinary finite depth
+responses verify, while the original stratified-rest failure and its mixing
+diagnosis remain explicit. A separately versioned physical initialization passes
+native derivatives, useful finite changes and matched opening-volume checks.
+Its spatial-refinement gates fail, so optimization is deferred pending resolved
+transport. Excavation-event remapping remains open. The fixed-domain grid map, one-day scientific
+objective and independent thirty-day reference are verified. The thirty-day
+coarse native transpose passes, but ordinary objective and profile differences
+fail at every declared scale, and its stopping rule precludes fitting. A separate
+original-model check passes the same tolerances at two smaller scales without
+replacing those failures. The independently verified lower-bound finite trial
+exceeds the original five-percent score target; candidate-point derivative checks
+and numerical admission remain open. The completion gates retain all failures and
+the excluded ice-mask hypothesis.
 
-Resting states remain at rest. Tracer and momentum remapping conserve the
-declared quantities. Compatible physics closes its budgets. Operator JVP/VJP
-and finite differences agree. The five geometry cases reach both refined-grid
-and discrete-realization checks. An optimum in the relaxed geometry must still
-be evaluated in its physical realization.
+- **Grid accuracy.** Hold the physical domain, forcing, total depth, and level
+  count fixed. Optimize placement against an independent refined solution using
+  common physical observation coordinates and measures. Check that moving the
+  grid cannot improve the score merely by moving its measurement.
+- **Physical passage design.** Use a strait or channel configuration with a
+  realizable opening and a transport diagnostic that measures the intended
+  exchange. Preflight allowed depths, wet connectivity, and the discrete
+  realization before adjustment or optimization. The original four-level closed
+  basin cannot demonstrate its proposed sustained-exchange objective.
 
-Primary locations are `veros/core/geometry.py`, numerical metric construction,
-pressure solvers, affected physics kernels, and their diagnostics. Removing
-partial-cell setting guards is the final consequence of validated support.
+For both, declare inventory and momentum conventions, remap prognostic histories,
+and rebuild metrics, density-related fields, pressure operators, boundary
+conditions, and gauges. Preserve fixed-concentration bathymetry semantics unless
+a caller explicitly requests another policy. Verify resting states, budgets,
+geometry-dependent products, and useful finite changes. A continuous aperture
+needs an independently evaluated discrete realization with stated physical
+equivalence. Retain physics guards outside validated support.
+
+### Decision gate
+
+Complete a selected finite-response study after its full derivative gates pass.
+Extend it to adjustment or statistics only when that response exists within the
+tested scope and supplies useful information for the question. New idealized
+configurations add evidence without completing the original global cells.
 
 ## 7. Statistical response
 
-Run the [shadowing evaluation](shadowing-evaluation-plan.md) as an explicit early
-investigation during M1. Compare NILSS and NILSAS using the existing per-step
-JVP/VJP machinery. Test whether they estimate the full statistical response or
-require an additional unstable contribution; a bounded shadowing direction is
-not sufficient evidence of an unbiased climate derivative.
+### M4a: Periodic invariant-response baseline
 
-### Implementation slices
+Retain the completed basin mean, variance, and smooth-event studies and their
+independent forward comparisons. These evaluate phase populations of a stable
+annual attractor. They do not measure chaotic variability or validate rare-event
+ocean response. Extend the periodic provider only for a selected composition.
+Annual adjustment evidence can be reused under exact compatibility checks.
 
-1. During M1, establish a feasibility benchmark with an understood stable
-   system, a chaotic test system, and a representative ocean configuration.
-   Measure transient growth, adjustment, autocorrelation, and finite-difference
-   signal versus sampling noise.
-2. Implement statistical observations and uncertainty accounting independently
-   of the sensitivity estimator. Check means, variances, and smooth exceedance
-   frequencies, including the sampling precision of each observable.
-3. Provide invariant responses from validated stable equilibria and cycles.
-   These are a baseline for the statistics interface, with a limited physical
-   scope.
-4. Compare shadowing and other candidate chaotic-response estimators against
-   independent ensemble finite differences on the feasibility benchmark. Select a method based on
-   validity, bias, variance, memory, and cost. Record assumptions and conditions
-   where the response may not be differentiable.
-5. Implement the selected estimator using shared JVP/VJP and integration tools.
-   Validate changed initial states, seeds, phases, longer windows, and larger
-   ensembles. Define which attractor is sampled when regimes coexist.
-6. Connect `statistical_response` to all seven tasks, including independently
-   evaluated closure-transfer and grid-accuracy objectives.
+### M4b: Conditional chaotic-ocean research
 
-### Acceptance gate
+The [full-response feasibility study](chaotic-response-feasibility.md) supplies
+independent density references and NILSS/NILSAS comparisons. Bounded shadowing
+can omit a resolved invariant-response contribution. The
+[shadowing evaluation](shadowing-evaluation-plan.md) is a candidate-method study,
+not a commitment to adopt one of those estimators.
 
-Statistical values and derivatives agree with independent forward ensembles
-within resolved sampling uncertainty. Forward/reverse consistency accompanies
-this check but does not replace it. Report convergence, effective sample size,
-uncertainty, and estimator scope. A successful stable-system test does not
-establish chaotic-ocean sensitivity. If no candidate is validated for the ocean
-configuration, retain an explicit capability limitation and continue estimator
-research.
+1. Establish a credible stationary sampling regime for the selected ocean,
+   distinguishing ongoing adjustment from variability. Compare calendar-matched
+   windows, changed starts, longer preparation, correlation times, and effective
+   sampling precision. Failed drift screens through years 21–50 leave this open.
+2. Measure a forward finite-response signal and its uncertainty for a small
+   control set. Compare perturbation sizes to separate finite-step bias from
+   noise. Independent finite differences remain a candidate primary estimator.
+   Any paired-run variance saving requires measured covariance.
+3. Budget tangent growth, unstable-subspace size, near-neutral directions,
+   orthogonalization, replay, and any higher derivative products. Compare a
+   scalable full-response method with forward ensemble alternatives only after
+   the sampling and signal prerequisites are credible.
+4. Validate the full response against independent references as well as its
+   internal transpose identities. Check changed starts, phases, segment sizes,
+   windows, and sample populations. Define the attractor or occupancy assumptions
+   and handle the forcing phase and constrained state consistently.
 
-## M5: Integrate and review all 35 cells
+### Decision gate
 
-- Exercise every task/response combination, including closure and geometry
-  composed with adjusted and statistical providers. These combinations need
-  validation even when the components pass separately.
-- Reuse the matrix CLI filters and opt-in acceptance lane. Keep fast numerical
-  tests separate from expensive global experiments, and retain failure evidence
-  and reproducible reference assets.
-- Review supported horizon, starting-state preparation, physical observation
-  definitions, budgets, priors, and sampling precision for each case. Fixed
-  initial preparation must remain distinct from differentiation of adjustment.
-- Record whether each failed scientific criterion reflects a numerical problem,
-  unresolved evidence, or an investigated scientific limitation. Maintain
-  failed checks. Do not replace them with expected-failure markers.
-- Publish a support matrix linking each cell to its measurements and limitations.
-  Extend to real observations and the AMOC resilience experiment only after the
-  relevant numerical and inference gates are satisfied.
+Adopt an estimator only where its bias, uncertainty, finite-perturbation behavior,
+and cost support the declared scientific decision. Start with means. Variances
+and event proxies additionally require sampling and smoothing-width studies.
+No resolved stationary regime or affordable derivative signal means the ocean
+study remains unsupported at the tested budget. Continue, reformulate, or defer
+explicitly. Internal reference-system success cannot complete that ocean gate.
 
-Each implementation slice should contain one coherent feature, its targeted
-verification, and updated support evidence. Extend the existing numerical
-capabilities. Start with connecting scientific objectives to the existing
-checkpoint adjoint and improving inverse-solver convergence. Follow up the
-established neutral-mixing findings where they limit a target case; adopt and
-validate a specific physical policy before extending its claimed support.
+## M5: Publish the support baseline and review selected compositions
+
+Perform support synthesis now, maintaining a record for all 35 cells with links
+to exact configurations, complete programs or blocked stages, retained checks,
+independent references, and measured costs. Keep the canonical status in the
+completion gates and the historical evidence in the assessment and continuation.
+Update the experimental paper and evidence index when its selected evidence
+changes, preserving the distinction between demonstrated and proposed questions.
+
+For each claimed composition, verify the actual response, control map, objective,
+and independent evaluation even when its components pass separately. Completed
+scientific failures can conclude unchanged experiments. Unsupported combinations
+remain explicit and need no repeated optimization merely to fill the matrix.
+
+Each further implementation slice should address one identified limitation,
+include its targeted verification, and update support evidence. Each scientific
+experiment should establish a stated result or narrow a stated uncertainty at
+its declared budget. These gates determine which capabilities to extend next.

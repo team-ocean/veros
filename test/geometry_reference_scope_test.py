@@ -15,6 +15,39 @@ def test_undeclared_statistical_geometry_method_stops_before_ocean_setup(monkeyp
         research.run("geometry_statistics", dict(mode="study", setup="global_4deg"), Checks())
 
 
+def test_geometry_inventory_does_not_accept_cases_from_provider_availability(monkeypatch, tmp_path):
+    from benchmarks.ad_demos import triage
+    from benchmarks.ad_demos.matrix import CASES
+
+    monkeypatch.setattr(triage, "CASES", {key: value for key, value in CASES.items() if value.task == "geometry"})
+    report = triage.inventory(tmp_path)
+    assert report["counts"] == dict(unverified_configuration=5)
+    for row in report["cases"]:
+        assert not row["missing_methods"]
+        assert row["reference_response_implemented"]
+        assert row["outcome"] != "all_checks_passed"
+
+
+def test_geometry_inventory_retains_resource_stop_without_accepting_partial_results(monkeypatch, tmp_path):
+    import json
+    from benchmarks.ad_demos import triage
+    from benchmarks.ad_demos.matrix import CASES
+
+    monkeypatch.setattr(triage, "CASES", {"geometry_local": CASES["geometry_local"]})
+    directory = tmp_path / "optimization-continuation/geometry-local-current"
+    directory.mkdir(parents=True)
+    (directory / "result.json").write_text(json.dumps(dict(status="running", checks=[])))
+    guard = directory.parent / "geometry-local-current-guard.json"
+    guard.write_text(json.dumps(dict(status="resource_stop", stop_reason="process_memory_limit")))
+    result = triage.inventory(tmp_path)
+    assert result["counts"] == dict(unverified_configuration=1)
+    attempt = result["cases"][0]["attempts"][0]
+    assert attempt["producer_status"] == "running"
+    assert attempt["guard_status"] == "resource_stop"
+    assert attempt["stop_reason"] == "process_memory_limit"
+    assert result["cases"][0]["evidence"] == [attempt["evidence"]]
+
+
 @pytest.mark.parametrize("response", ("equilibrium", "seasonal", "statistics"))
 @pytest.mark.usefixtures("jax_backend")
 def test_adjusted_reference_dispatch_retains_forward_climate_scope(monkeypatch, response):

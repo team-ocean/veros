@@ -70,6 +70,14 @@ def bathymetry_geometry(state, depth):
     full_depth = npx.sum(vs.maskT * vs.dzt, axis=2)
     bottom = npx.arange(settings.nz) == vs.kbot[..., None] - 1
     hfacT = npx.where(bottom, 1 + (depth - full_depth)[..., None] / vs.dzt, 1) * vs.maskT
+    return geometry_from_fractions(state, hfacT)
+
+
+@veros_kernel
+def geometry_from_fractions(state, hfacT):
+    """Derive open faces and column metrics from tracer-cell fractions."""
+    vs = state.variables
+    settings = state.settings
     hfacT = utilities.enforce_boundaries(hfacT, settings.enable_cyclic_x)
     hfacU = update(hfacT, at[:-1], npx.minimum(hfacT[:-1], hfacT[1:])) * vs.maskU
     hfacV = update(hfacT, at[:, :-1], npx.minimum(hfacT[:, :-1], hfacT[:, 1:])) * vs.maskV

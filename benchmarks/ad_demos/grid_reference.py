@@ -11,8 +11,7 @@ def refined_horizontal_origins(variables, settings, refinement):
         raise ValueError("Use an integer horizontal refinement >= 2")
     units = settings.degtom if settings.coord_degree else 1
     return {
-        axis
-        + "_origin": float(
+        axis + "_origin": float(
             getattr(variables, axis + "u")[2] - getattr(variables, "d" + axis + "t")[2] / units * (1 - 1 / refinement)
         )
         for axis in ("x", "y")

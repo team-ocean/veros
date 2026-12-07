@@ -319,7 +319,9 @@ def test_restart_preserves_candidate_geometry(tmp_path):
         object.__setattr__(runtime_settings, "diskless_mode", True)
     basin.prepared.install(basin.initial)
     restart.read_restart(basin.sim.state)
-    for name in ("hfacT", "hfacU", "hfacV", "ht", "hu", "hv", "hur", "hvr", "temp", "u"):
+    for name in ("hfacT", "hfacU", "hfacV", "ht", "hu", "hv", "hur", "hvr"):
+        np.testing.assert_array_equal(basin.sim.state.variables.get(name), final.variables.get(name), err_msg=name)
+    for name in ("temp", "u"):
         np.testing.assert_allclose(
             basin.sim.state.variables.get(name), final.variables.get(name), rtol=1e-12, atol=1e-12, err_msg=name
         )
@@ -327,6 +329,39 @@ def test_restart_preserves_candidate_geometry(tmp_path):
     resumed, _ = basin.prepared.advance(restored, n_steps=2)
     reference, _ = basin.prepared.advance(final, n_steps=2)
     np.testing.assert_allclose(resumed.variables.psi, reference.variables.psi, rtol=1e-12, atol=1e-12)
+
+
+@pytest.mark.parametrize("cyclic", (False, True))
+def test_restart_rejects_mismatched_wet_indices(tmp_path, cyclic):
+    import h5py
+    from bathymetry_helpers import make_simulation
+    from veros import restart
+    from veros.io_tools import hdf5 as h5tools
+
+    indices = np.ones((8, 10), dtype=int)
+    indices[2, 4] = 2
+    source = make_simulation(bottom_indices=indices, cyclic_x=cyclic).state
+    destination = make_simulation(cyclic_x=cyclic).state
+    filename = str(tmp_path / "topology.h5")
+    with source.settings.unlock(), destination.settings.unlock():
+        source.settings.restart_output_filename = source.settings.restart_input_filename = filename
+        destination.settings.restart_input_filename = filename
+    object.__setattr__(runtime_settings, "diskless_mode", False)
+    try:
+        restart.write_restart(source, force=True)
+        h5tools._wait_for_disk(filename)
+    finally:
+        object.__setattr__(runtime_settings, "diskless_mode", True)
+
+    with h5py.File(filename, "r+") as store:
+        store.attrs.pop("veros_reference_dzt", None)
+    expected = destination.variables.hfacT, destination.variables.temp
+    with pytest.raises(RuntimeError, match="different wet-cell indices"):
+        restart.read_restart(destination)
+    for array, expected_array in zip((destination.variables.hfacT, destination.variables.temp), expected, strict=True):
+        np.testing.assert_array_equal(array, expected_array)
+    restart.read_restart(source)
+    np.testing.assert_array_equal(source.variables.hfacT > 0, source.variables.maskT)
 
 
 @pytest.mark.parametrize("storage", ("ram", "disk"))
