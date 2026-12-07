@@ -75,11 +75,18 @@ def record_loss(records):
 input_values = [{"forcing": jnp.array(0.02 * index, dtype="float64")} for index in range(steps)]
 
 
-def reference(carry, parameters):
+def local_seed_objective(carry):
+    return 0.2 * (1 + rst.proc_rank) * jnp.sum(carry.variables["x"][2:-2, 2:-2])
+
+
+def reference(carry, parameters, *, with_seed=False):
     value = jnp.array(0.0)
     for inputs in input_values:
         carry, records = prepared.step(carry, parameters=parameters, step_inputs=inputs)
         value = value + record_loss(records)
+    if with_seed:
+        with tracing_context():
+            value = value + global_sum(local_seed_objective(carry))
     return value + terminal(carry, parameters=parameters)
 
 
@@ -92,8 +99,22 @@ def serial_compile(function, *args):
     return compiled
 
 
+class TerminalOnlyPrepared(Prepared):
+    def step(self, carry, *, parameters, step_inputs=None):
+        raise AssertionError("a zero-length window must not trace a step")
+
+
 observer_calls = []
 with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
+    zero_driver = CheckpointedIntegrator(TerminalOnlyPrepared(), terminal_objective=terminal)
+    zero = zero_driver.value_and_grad(initial, n_steps=0, parameters=parameters, directory=directory)
+    expected = np.zeros_like(x)
+    expected[2:-2, 2:-2] = 2 * x[2:-2, 2:-2]
+    np.testing.assert_allclose(zero.gradient.variables["x"], expected, rtol=1e-12)
+    np.testing.assert_allclose(zero.parameter_gradient["scale"], 2 * parameters["scale"], rtol=1e-12)
+    assert zero.statistics["forward_steps"] == zero.statistics["reverse_steps"] == 0
+    assert not list(Path(directory).iterdir())
+
     driver = CheckpointedIntegrator(prepared, terminal_objective=terminal, record_objective=record_loss)
     results = []
     for schedule in (
@@ -134,6 +155,19 @@ with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
     gradient = derivative(initial)
     np.testing.assert_allclose(result.gradient.variables["x"], gradient.variables["x"], rtol=1e-11, atol=1e-11)
 
+    # Each rank supplies its own seed for the downstream global objective.
+    seed = jax.grad(lambda carry: rst.proc_num * local_seed_objective(carry), allow_int=True)(result.final)
+    seeded_result = driver.value_and_grad(
+        initial, n_steps=steps, parameters=parameters, step_inputs=input_values, terminal_cotangent=seed
+    )
+    seeded_derivative = serial_compile(
+        jax.grad(lambda c: reference(c, parameters, with_seed=True) / rst.proc_num, allow_int=True), initial
+    )
+    np.testing.assert_allclose(seeded_result.value, result.value)
+    np.testing.assert_allclose(
+        seeded_result.gradient.variables["x"], seeded_derivative(initial).variables["x"], rtol=1e-11, atol=1e-11
+    )
+
     # Check rank-local parameters by perturbing one rank at a time.
     local_parameters = {"scale": parameters["scale"] + 0.01 * rst.proc_rank}
     local_result = driver.value_and_grad(
@@ -170,6 +204,21 @@ with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
     assert not list(Path(directory).iterdir())
     # Schedule divergence is rejected before numerical collectives.
     if rst.proc_num > 1:
+        observer_calls.clear()
+        try:
+            driver.value_and_grad(
+                initial,
+                n_steps=steps,
+                parameters=parameters,
+                step_inputs=input_values,
+                terminal_cotangent=seed if rst.proc_rank == 0 else None,
+                observer=lambda index, carry: observer_calls.append(index),
+            )
+        except ValueError as error:
+            assert "terminal cotangent" in str(error)
+        else:
+            raise AssertionError("inconsistent terminal cotangent presence was accepted")
+        assert not observer_calls
         try:
             driver.value_and_grad(
                 initial,
