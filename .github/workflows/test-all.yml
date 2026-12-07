@@ -1,7 +1,9 @@
-name: Tests
+name: CI
 
 on:
   pull_request:
+
+  merge_group:
 
   push:
     branches:
@@ -111,3 +113,49 @@ jobs:
 
       - name: Upload coverage
         uses: codecov/codecov-action@v1
+
+  test-install:
+    uses: ./.github/workflows/test-install.yml
+
+  test-conda:
+    uses: ./.github/workflows/test-conda.yml
+
+  pre-commit:
+    uses: ./.github/workflows/pre-commit.yml
+
+  build-docs:
+    uses: ./.github/workflows/build-docs.yml
+
+  build-distributions:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/build-distributions.yml
+
+  all-ok:
+    if: ${{ always() }}
+    needs: [test, test-install, test-conda, pre-commit, build-docs, build-distributions]
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    steps:
+      - name: Check every CI job conclusion
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          jq -e 'map_values(.result) | if all(.[]; . == "success") then . else error(tostring) end' <<< "$NEEDS"
+
+          # A matrix can report success when a leg is cancelled before a runner picks it up.
+          # Include previous attempts to retain results from jobs that were not rerun.
+          gh api --paginate \
+            "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs?filter=all&per_page=100" |
+            jq -se --arg gate "$GITHUB_JOB" '
+              [.[].jobs[] | select(.name != $gate)]
+              | if length == 0 then error("No CI jobs found") else . end
+              | group_by(.name)
+              | map(max_by(.run_attempt) | select(.conclusion != "success"))
+              | if length == 0 then true
+                else error(map("\(.name): \(.conclusion // .status)") | join("\n"))
+                end
+            '
