@@ -40,14 +40,15 @@ def prepare_inputs(vs_state, pyom_obj):
     return vs_state, pyom_obj
 
 
-@pytest.mark.parametrize("dst3", [False, True])
-def test_thermodynamics(pyom2_lib, dst3):
+@pytest.mark.parametrize("scheme", ["superbee", "upwind3", "dst3"])
+def test_thermodynamics(pyom2_lib, scheme):
     settings = {
         **TEST_SETTINGS,
-        "enable_dst3_advection": dst3,
-        "enable_superbee_advection": not dst3,
-        "enable_AB_time_stepping": not dst3,
-        "enable_take_P_diss_adv_from_tke": dst3,
+        "enable_superbee_advection": scheme == "superbee",
+        "enable_upwind3_advection": scheme == "upwind3",
+        "enable_dst3_advection": scheme == "dst3",
+        "enable_AB_time_stepping": scheme != "dst3",
+        "enable_take_P_diss_adv_from_tke": scheme == "dst3",
     }
     vs_state, pyom_obj = get_random_state(pyom2_lib, extra_settings=settings)
     vs_state, pyom_obj = prepare_inputs(vs_state, pyom_obj)
