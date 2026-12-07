@@ -63,7 +63,6 @@ then run the suite from the Veros repository root with the resulting extension::
 
 Use the same Python environment for the build and the tests.
 The suite covers hydrostatic Veros configurations with the original IDEMIX, TKE, and EKE closures.
-First-order W-grid upwind advection is available in Veros. The 2.3.1 reference exposes Superbee and DST3 in its closure integrators.
 
 If you deliberately introduced breaking changes, you can disable them during testing by prefixing them with::
 
