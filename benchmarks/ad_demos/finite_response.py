@@ -11,6 +11,19 @@ import numpy as np
 _ACTIVE_PRODUCT = None
 
 
+def checkpoint_compilation_options(config):
+    level = config.get("reverse_backend_optimization_level")
+    return {} if level is None else {"reverse_compiler_options": {"xla_backend_optimization_level": level}}
+
+
+def checkpoint_storage_options(config):
+    if config.get("checkpoint_storage", "host") != "device":
+        return {}
+    import jax
+
+    return {"checkpoint_device": jax.devices(config.get("device", "cpu"))[0]}
+
+
 def add_cotangents(left, right):
     import jax
 
@@ -44,7 +57,11 @@ class FiniteResponse:
 
         self.response = response
         self.prepared = response.ocean.prepared
-        self.driver = CheckpointedIntegrator(self.prepared, terminal_objective=lambda carry: jnp.asarray(0.0))
+        self.driver = CheckpointedIntegrator(
+            self.prepared,
+            terminal_objective=lambda carry: jnp.asarray(0.0),
+            **checkpoint_compilation_options(response.config),
+        )
         self.tangent_step = jax.jit(
             lambda c, p, dc, dp: jax.jvp(lambda c, p: self.prepared.step(c, parameters=p)[0], (c, p), (dc, dp))
         )
@@ -218,6 +235,7 @@ class FiniteResponse:
                         ram_checkpoints=self.response.config.get("ram_checkpoints", 4),
                         disk_checkpoints=self.response.config.get("disk_checkpoints", 0),
                     ),
+                    **checkpoint_storage_options(self.response.config),
                 )
                 adjoint = result.gradient
                 parameter_gradient = add_cotangents(parameter_gradient, result.parameter_gradient)
@@ -313,6 +331,7 @@ class TerminalFeature(ObservationFunction):
         self.driver = CheckpointedIntegrator(
             response.ocean.prepared,
             terminal_objective=lambda carry: scale * response.ocean.observe(carry)[index] + offset,
+            **checkpoint_compilation_options(response.config),
         )
 
     def value_and_grad(self, z):
@@ -335,6 +354,7 @@ class TerminalFeature(ObservationFunction):
                 ram_checkpoints=self.response.config.get("ram_checkpoints", 4),
                 disk_checkpoints=self.response.config.get("disk_checkpoints", 0),
             ),
+            **checkpoint_storage_options(self.response.config),
         )
         gradient = pullback((result.gradient, result.parameter_gradient))[0]
         jax.block_until_ready(gradient)
