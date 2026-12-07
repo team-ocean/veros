@@ -1,6 +1,6 @@
 from veros.core.operators import numpy as npx
 
-from veros import veros_routine, veros_kernel, KernelOutput
+from veros import veros_routine, veros_kernel, KernelOutput, runtime_settings
 from veros.distributed import global_sum
 from veros.variables import allocate
 from veros.core import advection, diffusion, isoneutral, density, utilities
@@ -172,7 +172,8 @@ def advect_temp_salt_enthalpy(state):
             / vs.dzt[npx.newaxis, npx.newaxis, 1:],
         )
 
-        vs.P_diss_adv = diffusion.dissipation_on_wgrid(state, diss, vs.kbot)
+        if settings.enable_tke or runtime_settings.pyom_compatibility_mode:
+            vs.P_diss_adv = diffusion.dissipation_on_wgrid(state, diss, vs.kbot)
 
     if settings.enable_conserve_energy and settings.enable_tke and settings.enable_take_P_diss_adv_from_tke:
         """
@@ -376,7 +377,9 @@ def thermodynamics(state):
     horizontal diffusion
     """
     with state.timers["isoneutral"]:
-        if settings.enable_hor_diffusion or settings.enable_biharmonic_mixing:
+        if runtime_settings.pyom_compatibility_mode and (
+            settings.enable_hor_diffusion or settings.enable_biharmonic_mixing
+        ):
             vs.dtemp_hmix = update(vs.dtemp_hmix, at[...], 0.0)
             vs.dsalt_hmix = update(vs.dsalt_hmix, at[...], 0.0)
             if settings.enable_conserve_energy:

@@ -1,6 +1,6 @@
 from veros.core.operators import numpy as npx
 
-from veros import veros_kernel, KernelOutput
+from veros import veros_kernel, KernelOutput, runtime_settings
 from veros.variables import allocate
 from veros.core import utilities
 from veros.core.operators import update, update_add, update_multiply, at
@@ -63,6 +63,19 @@ def dissipation_on_wgrid(state, diss, ks):
 
 
 @veros_kernel
+def _apply_horizontal_mixing(state, tracer, tendency, mixing):
+    vs = state.variables
+    dt = state.settings.dt_tracer
+    if runtime_settings.pyom_compatibility_mode:
+        tendency = update_add(tendency, at[2:-2, 2:-2, :], mixing[2:-2, 2:-2, :])
+        tracer = update_add(tracer, at[2:-2, 2:-2, :, vs.taup1], dt * mixing[2:-2, 2:-2, :])
+    else:
+        tendency = update(tendency, at[1:, 1:, :], mixing[1:, 1:, :])
+        tracer = update_add(tracer, at[..., vs.taup1], dt * tendency * vs.maskT)
+    return tracer, tendency
+
+
+@veros_kernel
 def tempsalt_biharmonic(state):
     """
     biharmonic mixing of temp and salinity,
@@ -75,17 +88,16 @@ def tempsalt_biharmonic(state):
 
     # update temp
     dtemp, flux_east, flux_north = biharmonic_diffusion(state, vs.temp[:, :, :, vs.tau], fxa)
-    vs.dtemp_hmix = update_add(vs.dtemp_hmix, at[2:-2, 2:-2, :], dtemp[2:-2, 2:-2, :])
-    vs.temp = update_add(vs.temp, at[2:-2, 2:-2, :, vs.taup1], settings.dt_tracer * dtemp[2:-2, 2:-2, :])
+    vs.temp, vs.dtemp_hmix = _apply_horizontal_mixing(state, vs.temp, vs.dtemp_hmix, dtemp)
 
     if settings.enable_conserve_energy:
         diss = compute_dissipation(state, vs.int_drhodT[..., vs.tau], flux_east, flux_north)
-        vs.P_diss_hmix = vs.P_diss_hmix + dissipation_on_wgrid(state, diss, vs.kbot)
+        diss_w = dissipation_on_wgrid(state, diss, vs.kbot)
+        vs.P_diss_hmix = vs.P_diss_hmix + diss_w if runtime_settings.pyom_compatibility_mode else diss_w
 
     # update salt
     dsalt, flux_east, flux_north = biharmonic_diffusion(state, vs.salt[:, :, :, vs.tau], fxa)
-    vs.dsalt_hmix = update_add(vs.dsalt_hmix, at[2:-2, 2:-2, :], dsalt[2:-2, 2:-2, :])
-    vs.salt = update_add(vs.salt, at[2:-2, 2:-2, :, vs.taup1], settings.dt_tracer * dsalt[2:-2, 2:-2, :])
+    vs.salt, vs.dsalt_hmix = _apply_horizontal_mixing(state, vs.salt, vs.dsalt_hmix, dsalt)
 
     if settings.enable_conserve_energy:
         diss = compute_dissipation(state, vs.int_drhodS[..., vs.tau], flux_east, flux_north)
@@ -107,17 +119,16 @@ def tempsalt_diffusion(state):
 
     # horizontal diffusion of temperature
     dtemp, flux_east, flux_north = horizontal_diffusion(state, vs.temp[:, :, :, vs.tau], settings.K_h)
-    vs.dtemp_hmix = update_add(vs.dtemp_hmix, at[2:-2, 2:-2, :], dtemp[2:-2, 2:-2, :])
-    vs.temp = update_add(vs.temp, at[2:-2, 2:-2, :, vs.taup1], settings.dt_tracer * dtemp[2:-2, 2:-2, :])
+    vs.temp, vs.dtemp_hmix = _apply_horizontal_mixing(state, vs.temp, vs.dtemp_hmix, dtemp)
 
     if settings.enable_conserve_energy:
         diss = compute_dissipation(state, vs.int_drhodT[..., vs.tau], flux_east, flux_north)
-        vs.P_diss_hmix = vs.P_diss_hmix + dissipation_on_wgrid(state, diss, vs.kbot)
+        diss_w = dissipation_on_wgrid(state, diss, vs.kbot)
+        vs.P_diss_hmix = vs.P_diss_hmix + diss_w if runtime_settings.pyom_compatibility_mode else diss_w
 
     # horizontal diffusion of salinity
     dsalt, flux_east, flux_north = horizontal_diffusion(state, vs.salt[:, :, :, vs.tau], settings.K_h)
-    vs.dsalt_hmix = update_add(vs.dsalt_hmix, at[2:-2, 2:-2, :], dsalt[2:-2, 2:-2, :])
-    vs.salt = update_add(vs.salt, at[2:-2, 2:-2, :, vs.taup1], settings.dt_tracer * dsalt[2:-2, 2:-2, :])
+    vs.salt, vs.dsalt_hmix = _apply_horizontal_mixing(state, vs.salt, vs.dsalt_hmix, dsalt)
 
     if settings.enable_conserve_energy:
         diss = compute_dissipation(state, vs.int_drhodS[..., vs.tau], flux_east, flux_north)

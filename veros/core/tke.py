@@ -1,4 +1,4 @@
-from veros import veros_kernel, veros_routine, KernelOutput
+from veros import veros_kernel, veros_routine, KernelOutput, runtime_settings
 from veros.variables import allocate
 from veros.core import advection, utilities
 from veros.core.operators import update, update_add, at, for_loop, numpy as npx
@@ -172,11 +172,12 @@ def integrate_tke_kernel(state):
             forc = forc + vs.eke_diss_iw
 
         else:  # and without EKE model
-            forc = forc + vs.K_diss_gm - vs.P_diss_skew
-            if not settings.enable_store_cabbeling_heat:
-                forc = forc - vs.P_diss_hmix - vs.P_diss_iso
+            forc = forc + vs.K_diss_gm
             if not settings.enable_store_lateral_friction_heat:
                 forc = forc + vs.K_diss_h
+            forc = forc - vs.P_diss_skew
+            if settings.enable_store_cabbeling_heat != runtime_settings.pyom_compatibility_mode:
+                forc = forc - vs.P_diss_hmix - vs.P_diss_iso
 
         forc = forc + vs.K_diss_bot
 

@@ -22,6 +22,7 @@ class GlobalFourDegreeTest(GlobalFourDegreeSetup):
         settings.kappaH_min = 0.0
         settings.enable_kappaH_profile = False
         settings.enable_Prandtl_tke = True
+        settings.enable_take_P_diss_adv_from_tke = False
 
     @veros_routine
     def set_forcing(self, state):

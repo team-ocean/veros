@@ -107,9 +107,10 @@ def integrate_eke_kernel(state):
     """
     forcing by dissipation by lateral friction and GM using TRM formalism or skew diffusion
     """
-    forc = vs.K_diss_gm - vs.P_diss_skew
+    forc = vs.K_diss_gm
     if not settings.enable_store_lateral_friction_heat:
         forc = forc + vs.K_diss_h
+    forc = forc - vs.P_diss_skew
 
     """
     store transfer due to isopycnal and horizontal mixing from dyn. enthalpy

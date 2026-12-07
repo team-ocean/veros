@@ -1,6 +1,6 @@
 from veros.core.operators import numpy as npx
 
-from veros import veros_kernel, veros_routine, KernelOutput
+from veros import veros_kernel, veros_routine, KernelOutput, runtime_settings
 from veros.variables import allocate
 from veros.core import advection, utilities
 from veros.core.operators import update, update_add, at, for_loop
@@ -41,7 +41,9 @@ def set_idemix_parameter(state):
         * vs.maskW
     )
 
-    if settings.enable_idemix_hor_diffusion or settings.enable_idemix_hor_diffusion_iter:
+    if settings.enable_idemix_hor_diffusion_iter or (
+        runtime_settings.pyom_compatibility_mode and settings.enable_idemix_hor_diffusion
+    ):
         dt = settings.dt_tracer
         if settings.enable_idemix_hor_diffusion_iter:
             dt = dt / settings.idemix_hor_diffusion_iter
@@ -72,10 +74,12 @@ def integrate_idemix_kernel(state):
 
     else:  # shortcut without EKE model
         if settings.enable_store_gm_diss_in_idemix:
-            forc = vs.K_diss_gm - vs.P_diss_skew
+            forc = vs.K_diss_gm
         if not settings.enable_store_lateral_friction_heat:
             forc = forc + vs.K_diss_h
-        if not settings.enable_store_cabbeling_heat:
+        if settings.enable_store_gm_diss_in_idemix:
+            forc = forc - vs.P_diss_skew
+        if settings.enable_store_cabbeling_heat != runtime_settings.pyom_compatibility_mode:
             forc = forc - vs.P_diss_hmix - vs.P_diss_iso
 
     if settings.enable_eke and (settings.enable_eke_diss_bottom or settings.enable_eke_diss_surfbot):
